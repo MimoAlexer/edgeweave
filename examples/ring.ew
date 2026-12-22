@@ -1,0 +1,5 @@
+# A single one makes one lap every 16 rising edges.
+clock tick 5
+dff q next tick init 0000000000000001
+gate next CAT q[14:0] q[15]
+probe q

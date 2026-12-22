@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1260" viewBox="0 0 1500 1260" role="img" aria-labelledby="title description">
+<title id="title">One reading finds a fault. Seven locate it.</title>
+<desc id="description">In a six-stage register, sampling three pins at 40 ns detects every flip. Up to nine faults yield the same reading. Seven samples are necessary and sufficient to identify both the bit and injection time.</desc>
+<rect x="0.0" y="0.0" width="1500.0" height="1260.0" fill="#FCFBF7"/>
+<text x="65.0" y="54.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="138.0" font-size="57" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">One reading finds a fault. Seven locate it.</text>
+<text x="65.0" y="198.0" font-size="30" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Flip one of six bits at one of six times. Read the serial output, bit 3 and bit 2.</text>
+<text x="65.0" y="275.0" font-size="33" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Cases with the same reading at 40 ns</text>
+<text x="65.0" y="321.0" font-size="28" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Only the clean run gives 100. Nine different faults give 101.</text>
+<rect x="103.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="103.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="103.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="103.0" y="514.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="103.0" y="487.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="103.0" y="460.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="155.0" y="448.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">6</text>
+<text x="155.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">000</text>
+<rect x="269.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="269.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="269.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="321.0" y="529.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">3</text>
+<text x="321.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">001</text>
+<rect x="435.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="435.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="435.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="435.0" y="514.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="435.0" y="487.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="435.0" y="460.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="487.0" y="448.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">6</text>
+<text x="487.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">010</text>
+<rect x="601.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="601.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="601.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="601.0" y="514.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="601.0" y="487.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="653.0" y="475.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">5</text>
+<text x="653.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">011</text>
+<rect x="767.0" y="595.0" width="104.0" height="23.0" fill="#006D68"/>
+<text x="819.0" y="583.0" font-size="29" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">1</text>
+<text x="819.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">100</text>
+<rect x="933.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="514.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="487.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="460.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="433.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="406.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="933.0" y="379.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="985.0" y="367.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">9</text>
+<text x="985.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">101</text>
+<rect x="1099.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="1099.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="1099.0" y="541.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="1099.0" y="514.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="1099.0" y="487.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="1151.0" y="475.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">5</text>
+<text x="1151.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">110</text>
+<rect x="1265.0" y="595.0" width="104.0" height="23.0" fill="#B34221"/>
+<rect x="1265.0" y="568.0" width="104.0" height="23.0" fill="#B34221"/>
+<text x="1317.0" y="556.0" font-size="29" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<text x="1317.0" y="658.0" font-size="29" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">111</text>
+<rect x="65.0" y="704.0" width="1370.0" height="2.0" fill="#DCE5E4"/>
+<text x="65.0" y="767.0" font-size="33" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Minimum readings for each question</text>
+<text x="67.0" y="838.0" font-size="25" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Did any bit flip?</text>
+<rect x="705.0" y="811.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="797.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="889.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="981.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1073.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1165.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1257.0" y="811.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<text x="1407.0" y="837.0" font-size="28" fill="#006D68" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">1</text>
+<text x="67.0" y="893.0" font-size="25" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">When did a known bit flip?</text>
+<rect x="705.0" y="866.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="797.0" y="866.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="889.0" y="866.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="981.0" y="866.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1073.0" y="866.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1165.0" y="866.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1257.0" y="866.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<text x="1407.0" y="892.0" font-size="28" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<text x="67.0" y="948.0" font-size="25" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Which bit flipped at a known time?</text>
+<rect x="705.0" y="921.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="797.0" y="921.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="889.0" y="921.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="981.0" y="921.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1073.0" y="921.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1165.0" y="921.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<rect x="1257.0" y="921.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<text x="1407.0" y="947.0" font-size="28" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<text x="67.0" y="1003.0" font-size="25" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">When did the fault occur?</text>
+<rect x="705.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="797.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="889.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="981.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1073.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1165.0" y="976.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1257.0" y="976.0" width="84.0" height="32.0" fill="#DCE5E4"/>
+<text x="1407.0" y="1002.0" font-size="28" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">6</text>
+<text x="67.0" y="1058.0" font-size="25" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Which bit flipped?</text>
+<rect x="705.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="797.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="889.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="981.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1073.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1165.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<rect x="1257.0" y="1031.0" width="84.0" height="32.0" fill="#102D3B"/>
+<text x="1407.0" y="1057.0" font-size="28" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">7</text>
+<text x="67.0" y="1113.0" font-size="25" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Which bit flipped, and when?</text>
+<rect x="705.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="797.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="889.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="981.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="1073.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="1165.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<rect x="1257.0" y="1086.0" width="84.0" height="32.0" fill="#006D68"/>
+<text x="1407.0" y="1112.0" font-size="28" fill="#006D68" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">7</text>
+<rect x="65.0" y="1165.0" width="1370.0" height="2.0" fill="#DCE5E4"/>
+<text x="65.0" y="1220.0" font-size="22" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">36 faults + one clean run  /  666 pairs  /  Flips at 0, 4, 8, 12, 16 or 20 ns  /  examples/serial6.ew</text>
+</svg>

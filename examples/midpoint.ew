@@ -1,0 +1,43 @@
+# Five ways to round the signed midpoint toward negative infinity.
+input left 00000000
+input right 00000000
+
+# A narrow sum can wrap before the shift.
+gate sum ADD left right
+gate wrapped ASR sum 1
+
+# Shifting each operand first loses both low bits.
+gate half_left ASR left 1
+gate half_right ASR right 1
+gate split ADD half_left half_right
+
+# The shared bits have twice their place value in the sum.
+gate common AND left right
+gate distinct XOR left right
+gate half_distinct ASR distinct 1
+gate corrected ADD common half_distinct
+
+# Sign-extend before adding. Discard the low bit of the exact sum.
+gate ext_left CAT left[7] left
+gate ext_right CAT right[7] right
+gate wide ADD ext_left ext_right
+gate reference BUF wide[8:1]
+
+# Bias signed inputs into unsigned order. No sign bit is duplicated.
+const bias 10000000
+const pad 0
+gate offset_left XOR left bias
+gate offset_right XOR right bias
+gate padded_left CAT pad offset_left
+gate padded_right CAT pad offset_right
+gate unsigned_sum ADD padded_left padded_right
+gate biased XOR unsigned_sum[8:1] bias
+
+# Check whether the wrapped result lies outside the original interval.
+gate forward SLE left right
+gate lower MUX forward right left
+gate upper MUX forward left right
+gate low SLT wrapped lower
+gate high SLT upper wrapped
+gate outside OR low high
+probe left right wrapped split corrected reference biased outside

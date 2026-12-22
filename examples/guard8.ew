@@ -1,0 +1,35 @@
+# Four phase bits and three check bits. Each rising edge corrects a
+# single corrupted bit (if present), then advances the phase modulo 16.
+# Set --image mask=examples/trust.hex to regenerate parity without repair.
+clock tick 5
+dff q next tick init 0000000
+
+# XOR syndrome columns for data bits 0..3 are 3, 5, 6 and 7.
+# The check bits have columns 1, 2 and 4.
+rom expected q[3:0] 000 011 101 110 110 101 011 000 111 100 010 001 001 010 100 111
+gate syndrome XOR expected q[6:4]
+rom mask syndrome 0000 0000 0000 0001 0000 0010 0100 1000
+gate phase XOR q[3:0] mask
+
+# Encode phase + 1, storing the new parity above the new data.
+rom next phase 0110001 1010010 1100011 1100100 1010101 0110110 0000111 1111000 1001001 0101010 0011011 0011100 0101101 1001110 1111111 0000000
+
+# Store overall parity for the next codeword. An even total parity
+# together with a nonzero syndrome indicates an uncorrectable pair.
+rom ext_next phase 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0
+dff ext ext_next tick init 0
+gate folded XOR q[6:4] q[3:1]
+gate pair0 XOR folded[2] folded[1]
+gate pair1 XOR folded[0] q[0]
+gate parity XOR pair0 pair1
+gate even XNOR ext parity
+const zero 000
+gate synzero EQ syndrome zero
+gate dirty NOT synzero
+gate failed AND even dirty
+
+# A separate sticky alarm remembers detection. This ninth storage bit
+# is outside the protected eight-bit word.
+gate latch OR alarm failed
+dff alarm latch tick init 0
+probe phase syndrome failed alarm

@@ -1,0 +1,34 @@
+# Synchronous 4-bit up-counter. Enable participates in the carry chain.
+clock tick 5
+input en 1
+dff q0 d0 tick init 0
+dff q1 d1 tick init 0
+dff q2 d2 tick init 0
+dff q3 d3 tick init 0
+
+gate d0 XOR q0 en
+gate c1 AND q0 en
+gate d1 XOR q1 c1
+gate c2 AND q1 c1
+gate d2 XOR q2 c2
+gate c3 AND q2 c2
+gate d3 XOR q3 c3
+
+# Disable on the third rising edge, then resume on the fifth.
+at 25 en 0
+at 45 en 1
+probe tick en q3 q2 q1 q0
+expect 5 q0 1
+expect 35 q1 1
+expect 35 q0 0
+expect 45 q0 1
+expect 55 q2 1
+expect 165 q3 1
+expect 165 q2 1
+expect 165 q1 1
+expect 165 q0 1
+expect 175 q3 0
+expect 175 q2 0
+expect 175 q1 0
+expect 175 q0 0
+until 180

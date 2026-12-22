@@ -1,0 +1,12 @@
+# Run with --vectors examples/pulse_train.csv
+# Both paths delay an isolated edge by 14 ns. Only the order differs.
+input pulse 0
+gate first BUF pulse after 1
+gate second BUF first after 3
+gate ordered BUF second after 10
+
+gate slow BUF pulse after 10
+gate middle BUF slow after 3
+gate reversed BUF middle after 1
+probe pulse first second ordered slow middle reversed
+until 179

@@ -1,0 +1,2 @@
+# Two loads, DEC, ADD, taken JNZ, skipped LOAD, XOR and HALT.
+07 20 60 40 86 1F C3 E0

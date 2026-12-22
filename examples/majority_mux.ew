@@ -1,0 +1,9 @@
+# Choose the common value of a and b if they agree, else follow c.
+# This version implements the same binary function but loses some
+# information about unknown inputs.
+input c 0
+input b 0
+input a 0
+gate agree XNOR a b
+gate vote MUX agree c a
+probe a b c vote

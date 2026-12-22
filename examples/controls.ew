@@ -1,0 +1,34 @@
+# A falling-edge register with a six-nanosecond clock-to-Q delay.
+# ctrl[0] enables capture. ctrl[1] requests a synchronous reset to 0101.
+clock clk 2
+input ctrl[1:0] 01
+input data[3:0] 1011
+dff q[3:0] data clk init 0000 edge falling enable ctrl[0] reset ctrl[1] 0101 after 6
+dff observed q clk init 1111
+probe clk ctrl data q observed
+
+# The first capture is still in flight at the disabled falling edge at 8.
+at 6 ctrl 00
+at 6 data 0001
+at 12 ctrl 10
+at 16 ctrl 01
+at 16 data 0111
+at 20 ctrl 0x
+at 20 data 0110
+at 24 ctrl x0
+at 28 ctrl 11
+at 28 data 0000
+at 32 ctrl 01
+at 32 data 1110
+
+expect 8 q 0000
+expect 10 q 1011
+expect 10 observed 1011
+expect 14 q 1011
+expect 18 q 0101
+expect 22 q 0111
+expect 26 q 011x
+expect 30 q 01xx
+expect 34 q 0101
+expect 38 q 1110
+until 40

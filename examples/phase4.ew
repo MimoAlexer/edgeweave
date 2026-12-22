@@ -1,0 +1,6 @@
+# Binary modulo-16 counter. Every 4-bit word is a valid phase.
+clock tick 5
+const one 0001
+dff q next tick init 0000
+gate next ADD q one
+probe q

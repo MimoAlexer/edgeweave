@@ -1,0 +1,8 @@
+# Reference for ripple8. Pad both operands before adding to preserve carry.
+input left 00000000
+input right 00000000
+const zero 0
+gate a CAT zero left
+gate b CAT zero right
+gate result ADD a b
+probe left right result

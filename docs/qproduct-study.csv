@@ -1,0 +1,5 @@
+method,pairs,exact,maximum_error,signed_sum,absolute_sum,squared_sum
+wrapped,65536,2303,256,-31872,31872,86357
+clipped,65536,2303,1,-31617,31617,20822
+half_up,65536,2303,1,895,16257,5462
+even,65536,2303,1,-1,16257,5462

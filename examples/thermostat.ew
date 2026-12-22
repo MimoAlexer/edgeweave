@@ -1,0 +1,14 @@
+# A heater switches on below -3, off at +3, and holds in between.
+clock tick 5
+input temp 0000
+const start 1101
+const stop 0011
+gate cold SLT temp start
+gate warm SLE stop temp
+gate keep OR heat cold
+gate cool NOT warm
+gate next AND keep cool
+dff heat next tick init 0
+sampled heat next 1 when cold
+sampled heat next 0 when warm
+probe temp cold warm heat

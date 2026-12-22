@@ -1,0 +1,2 @@
+# At ready=1 the counter keeps incrementing instead of freezing.
+@1 0

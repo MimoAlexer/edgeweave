@@ -1,0 +1,26 @@
+# One-bit full adder. Row t adds the three bits of t.
+input a 0
+input b 0
+input cin 0
+gate partial XOR a b
+gate sum XOR partial cin
+gate generate AND a b
+gate propagate AND partial cin
+gate cout OR generate propagate
+at 1 cin 1
+at 2 cin 0
+at 2 b 1
+at 3 cin 1
+at 4 cin 0
+at 4 b 0
+at 4 a 1
+at 5 cin 1
+at 6 cin 0
+at 6 b 1
+at 7 cin 1
+probe a b cin cout sum
+expect 3 cout 1
+expect 4 cout 0
+expect 7 cout 1
+expect 7 sum 1
+until 7

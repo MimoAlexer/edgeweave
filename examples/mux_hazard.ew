@@ -1,0 +1,21 @@
+# Both data inputs are one. Select changes once at 40 ns.
+# Delay the falling and rising arms separately to expose a static hazard.
+clock tick 50
+input select 0
+input a 1
+input b 1
+gate inverted NOT select
+gate old_path AND inverted a after 2
+gate new_path AND select b after 9
+gate mux OR old_path new_path after 3
+
+# A redundant term holds the output high throughout this handoff.
+gate consensus AND a b
+gate safe OR mux consensus
+dff sampled mux tick init 1
+dff guarded safe tick init 1
+at 40 select 1
+probe tick select old_path new_path mux safe sampled guarded
+always 30 70 safe 1
+always 30 70 guarded 1
+until 70

@@ -1,0 +1,9 @@
+# Operand isolation. Disable both inputs before multiplication.
+input a 00000000
+input b 01010101
+input enable 1
+const zero 00000000
+gate left MUX enable zero a
+gate right MUX enable zero b
+gate y UMUL left right
+probe y

@@ -1,0 +1,20 @@
+# Reusable synchronous 4-bit shift register. The vector file supplies
+# serial data and hold level, plus expected outputs. Run both in a suite
+#   ./edgeweave suite examples/shift.ew examples/hold.csv examples/unknown.csv --jobs 2
+# Or inspect the individual waveforms
+#   ./edgeweave run examples/shift.ew --vectors examples/hold.csv
+#   ./edgeweave run examples/shift.ew --vectors examples/unknown.csv
+clock clk 2
+input serial 0
+input hold 0
+
+gate d0 MUX hold serial q0
+gate d1 MUX hold q0 q1
+gate d2 MUX hold q1 q2
+gate d3 MUX hold q2 q3
+dff q0 d0 clk init 0
+dff q1 d1 clk init 0
+dff q2 d2 clk init 0
+dff q3 d3 clk init 0
+
+probe clk serial hold q3 q2 q1 q0

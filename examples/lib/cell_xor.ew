@@ -1,0 +1,8 @@
+# Reuse the first XOR for propagation. Some unknowns now obscure a carry.
+module full x y cin -> sum cout
+gate partial XOR x y
+gate sum XOR partial cin
+gate generated AND x y
+gate passed AND partial cin
+gate cout OR generated passed
+end

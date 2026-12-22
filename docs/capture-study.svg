@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="988" viewBox="0 0 1440 988" role="img" aria-labelledby="title desc">
+<title id="title">A register samples a one between two zeros</title>
+<desc id="desc">A data input changes at the same time as a rising clock edge. The exclusive OR of the new input and old register is high during sampling. Both settled values of that wire are low. A second register captures the one.</desc>
+<rect x="0" y="0" width="1440" height="988" rx="0" fill="#FCFBF7"/>
+<text x="68" y="57" font-size="19" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#006C69">EDGEWEAVE    /    DIGITAL LOGIC EXPERIMENT</text>
+<text x="68" y="126" font-size="52" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">The waveform shows 0. The register sees 1.</text>
+<text x="68" y="169" font-size="24" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">At 2 ns the input changes on a rising clock edge. Two registers sample before their outputs update.</text>
+<text x="68" y="251" font-size="24" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#47606C">Signal</text>
+<text x="525" y="230" font-size="25" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">Before the edge</text>
+<text x="525" y="262" font-size="19" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="400" fill="#47606C">Previous state</text>
+<text x="851" y="230" font-size="25" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">At sampling</text>
+<text x="851" y="262" font-size="19" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="400" fill="#47606C">New input, old registers</text>
+<text x="1177" y="230" font-size="25" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">After updates</text>
+<text x="1177" y="262" font-size="19" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="400" fill="#47606C">Recorded waveform</text>
+<text x="68" y="330" font-size="26" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">Input</text>
+<text x="68" y="362" font-size="20" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">d</text>
+<rect x="384" y="292" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="525" y="352" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="710" y="292" width="282" height="88" rx="9" fill="#D2EBE6"/>
+<text x="851" y="352" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#006C69">1</text>
+<rect x="1036" y="292" width="282" height="88" rx="9" fill="#D2EBE6"/>
+<text x="1177" y="352" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#006C69">1</text>
+<text x="68" y="433" font-size="26" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">First register</text>
+<text x="68" y="465" font-size="20" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">launch</text>
+<rect x="384" y="395" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="525" y="455" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="710" y="395" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="851" y="455" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="1036" y="395" width="282" height="88" rx="9" fill="#D2EBE6"/>
+<text x="1177" y="455" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#006C69">1</text>
+<text x="68" y="536" font-size="26" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">XOR wire</text>
+<text x="68" y="568" font-size="20" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">d XOR launch</text>
+<rect x="384" y="498" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="525" y="558" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="710" y="498" width="282" height="88" rx="9" fill="#B04021"/>
+<text x="851" y="558" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#FFFFFF">1</text>
+<rect x="1036" y="498" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="1177" y="558" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<text x="68" y="639" font-size="26" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">Second register</text>
+<text x="68" y="671" font-size="20" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">samples the XOR wire</text>
+<rect x="384" y="601" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="525" y="661" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="710" y="601" width="282" height="88" rx="9" fill="#EDF2F1"/>
+<text x="851" y="661" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#47606C">0</text>
+<rect x="1036" y="601" width="282" height="88" rx="9" fill="#006C69"/>
+<text x="1177" y="661" font-size="47" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="700" fill="#FFFFFF">1</text>
+<path d="M953 559 C1024 559 1008 631 1067 640" fill="none" stroke="#FCFBF7" stroke-width="9" stroke-linecap="round"/>
+<path d="M953 559 C1024 559 1008 631 1067 640" fill="none" stroke="#112D38" stroke-width="4" stroke-linecap="round"/>
+<path d="M1058 629 L1076 641 L1055 649 Z" fill="#112D38" stroke="#FCFBF7" stroke-width="2"/>
+<text x="68" y="751" font-size="23" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#112D38">The XOR is high only at sampling. The second register keeps that 1 after the XOR returns to 0.</text>
+<rect x="68" y="790" width="1304" height="2" rx="0" fill="#B7CECF"/>
+<text x="68" y="848" font-size="37" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="700" fill="#B04021">131,072 of 524,288 samples</text>
+<text x="68" y="890" font-size="22" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#112D38">Across 65,536 binary input histories, the XOR was high at sampling and low on both sides in 25% of cases.</text>
+<text x="68" y="941" font-size="20" font-family="DejaVu Sans, sans-serif" text-anchor="start" font-weight="400" fill="#47606C">The three columns represent phases within a digital simulation. They do not describe an analog pulse width.</text>
+</svg>

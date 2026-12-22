@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="824" viewBox="0 0 1280 824" role="img" aria-labelledby="title desc">
+<title id="title">How often a ripple adder loses a known output bit</title>
+<desc id="desc">All ternary operand pairs for widths one to eight. XOR propagation loses information for 13.24 percent of eight-bit pairs. OR propagation has zero losses for each tested width.</desc>
+<rect width="1280" height="824" fill="#FCFBF7"/>
+<text x="64" y="54" fill="#006F6D" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">EDGEWEAVE    /    DIGITAL LOGIC EXPERIMENT</text>
+<text x="64" y="120" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="48" font-weight="700" text-anchor="start">Same binary sum. Different answers for x.</text>
+<text x="64" y="163" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start">Both 8-bit adders pass 65,536 binary tests. Unknowns reveal a difference.</text>
+<text x="64" y="229" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start">Pairs with at least one lost output bit</text>
+<text x="64" y="260" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="start">Share of all patterns using 0, 1 and x</text>
+<line x1="805" y1="225" x2="838" y2="225" stroke="#CC4E2B" stroke-width="7"/>
+<text x="850" y="232" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">XOR carry</text>
+<line x1="1020" y1="225" x2="1053" y2="225" stroke="#006F6D" stroke-width="7"/>
+<text x="1065" y="232" fill="#006F6D" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">OR carry</text>
+<line x1="125" y1="620" x2="1204" y2="620" stroke="#CED8D6" stroke-width="1.5"/>
+<text x="107" y="627" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="end">0%</text>
+<line x1="125" y1="515" x2="1204" y2="515" stroke="#CED8D6" stroke-width="1.5"/>
+<text x="107" y="522" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="end">5%</text>
+<line x1="125" y1="410" x2="1204" y2="410" stroke="#CED8D6" stroke-width="1.5"/>
+<text x="107" y="417" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="end">10%</text>
+<line x1="125" y1="305" x2="1204" y2="305" stroke="#CED8D6" stroke-width="1.5"/>
+<text x="107" y="312" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="end">15%</text>
+<rect x="151" y="620.00" width="78" height="0.00" fill="#CC4E2B"/>
+<text x="190" y="606" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">0.00%</text>
+<text x="190" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">1</text>
+<rect x="286" y="568.15" width="78" height="51.85" fill="#CC4E2B"/>
+<text x="325" y="554" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">2.47%</text>
+<text x="325" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">2</text>
+<rect x="421" y="522.06" width="78" height="97.94" fill="#CC4E2B"/>
+<text x="460" y="508" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">4.66%</text>
+<text x="460" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">3</text>
+<rect x="556" y="482.37" width="78" height="137.63" fill="#CC4E2B"/>
+<text x="595" y="468" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">6.55%</text>
+<text x="595" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">4</text>
+<rect x="691" y="445.67" width="78" height="174.33" fill="#CC4E2B"/>
+<text x="730" y="432" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">8.30%</text>
+<text x="730" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">5</text>
+<rect x="826" y="410.32" width="78" height="209.68" fill="#CC4E2B"/>
+<text x="865" y="396" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">9.98%</text>
+<text x="865" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">6</text>
+<rect x="961" y="375.80" width="78" height="244.20" fill="#CC4E2B"/>
+<text x="1000" y="362" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">11.63%</text>
+<text x="1000" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">7</text>
+<rect x="1096" y="341.94" width="78" height="278.06" fill="#CC4E2B"/>
+<text x="1135" y="328" fill="#CC4E2B" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">13.24%</text>
+<text x="1135" y="657" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<line x1="125" y1="620" x2="1204" y2="620" stroke="#006F6D" stroke-width="4"/>
+<text x="665" y="692" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" text-anchor="middle">Operand width in bits</text>
+<line x1="64" y1="721" x2="1216" y2="721" stroke="#BFCBC9" stroke-width="1.5"/>
+<text x="64" y="760" fill="#132D38" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">At 8 bits, XOR carry loses information on 5,699,750 of 43,046,721 pairs. OR carry loses none.</text>
+<text x="64" y="795" fill="#475F6A" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="start">A bit counts as lost when the gate simulation returns x but all binary completions agree on 0 or 1.</text>
+</svg>

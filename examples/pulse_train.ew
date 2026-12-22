@@ -1,0 +1,47 @@
+# Eleven pulses through chains with equal total rise and fall delays (14 ns).
+# Each pair R/F gives the rise and fall delays for one buffer.
+input pulse 0
+gate i1 BUF pulse after 3/4
+gate i2 BUF i1 after 5/4
+gate i3 BUF i2 after 6
+gate t1 BUF pulse after 3/4 transport
+gate t2 BUF t1 after 5/4 transport
+gate t3 BUF t2 after 6 transport
+gate flat BUF pulse after 14
+gate mismatch XOR i3 t3
+
+# Drive high on half-open intervals [rise, fall).
+at 20 pulse 1
+at 21 pulse 0
+at 30 pulse 1
+at 32 pulse 0
+at 40 pulse 1
+at 43 pulse 0
+at 50 pulse 1
+at 54 pulse 0
+at 60 pulse 1
+at 65 pulse 0
+at 72 pulse 1
+at 78 pulse 0
+at 86 pulse 1
+at 93 pulse 0
+at 95 pulse 1
+at 101 pulse 0
+at 105 pulse 1
+at 110 pulse 0
+at 115 pulse 1
+at 122 pulse 0
+at 128 pulse 1
+at 136 pulse 0
+
+# Both paths have settled from x to 0 at 14 ns.
+probe pulse t1 t2 t3 i1 i2 i3 flat mismatch
+always 14 159 flat 0
+always 14 85 i3 0
+always 86 91 i3 1
+always 92 99 i3 0
+always 100 135 i3 1
+always 136 141 i3 0
+always 142 149 i3 1
+always 150 159 i3 0
+until 159

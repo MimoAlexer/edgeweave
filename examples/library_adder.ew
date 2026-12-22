@@ -1,0 +1,7 @@
+# Load with --library examples/lib/word.ew --library examples/lib/cell_or.ew
+input a 1010
+input b 0111
+input cin 1
+use dut add4 a b cin -> sum cout
+gate result CAT cout sum
+probe result

@@ -1,0 +1,47 @@
+# One outstanding request. Toggle the request only when the prior
+# acknowledgement has made the round trip. Edges coincide at 15 and 45 ns.
+clock producer 3
+clock consumer 5
+input send 0
+
+gate busy XOR req reply
+gate ready NOT busy
+gate take AND send ready
+gate next_req XOR req take
+dff req next_req producer init 0
+
+dff rx1 req consumer init 0
+dff rx2 rx1 consumer init 0
+dff rx3 rx2 consumer init 0
+gate accepted XOR rx2 rx3
+
+dff ack1 rx2 producer init 0
+dff reply ack1 producer init 0
+probe producer consumer send busy req rx1 rx2 accepted ack1 reply
+
+at 1 send 1
+at 4 send 0
+# This request is deliberately ignored while busy.
+at 7 send 1
+at 10 send 0
+at 28 send 1
+at 34 send 0
+
+# Check every transfer, including ones added by new stimuli.
+respond rising busy 1 12 accepted 1
+respond rising accepted 5 12 busy 0
+respond falling busy 1 3 accepted 0
+
+expect 3 req 1
+expect 9 req 1
+expect 15 accepted 1
+expect 15 ack1 0
+expect 21 ack1 1
+expect 25 accepted 0
+expect 27 busy 0
+expect 33 req 0
+expect 45 accepted 1
+expect 45 ack1 1
+expect 55 accepted 0
+expect 57 busy 0
+until 60

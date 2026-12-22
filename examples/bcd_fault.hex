@@ -1,0 +1,2 @@
+# Fault injection for the comparison demo. After 9, load 1 instead of 0.
+@9 1

@@ -1,0 +1,6 @@
+/edgeweave
+/build/
+/dist/
+__pycache__/
+*.pyc
+*.vcd

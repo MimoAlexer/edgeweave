@@ -1,0 +1,6 @@
+method,pairs,wrong,maximum_error,total_absolute_error,mean_absolute_error,mean_signed_error
+wrapped,65536,16384,128,2097152,32.0,0.25
+split,65536,16384,1,16384,0.25,-0.25
+corrected,65536,0,0,0,0.0,0.0
+reference,65536,0,0,0,0.0,0.0
+biased,65536,0,0,0,0.0,0.0

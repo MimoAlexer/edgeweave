@@ -1,0 +1,52 @@
+# Output the majority of the last three input samples.
+clock tick 5
+input serial 0
+const one 1
+
+# Warm up for two edges so initial history never counts as test data.
+dff started one tick init 0
+dff primed started tick init 0
+gate window CAT history serial
+dff history window[1:0] tick init 00
+
+gate ab AND window[2] window[1]
+gate ac AND window[2] window[0]
+gate bc AND window[1] window[0]
+gate either OR ab ac
+gate majority OR either bc
+dff filtered majority tick init 0 enable primed
+
+# Each sample can qualify one row of the truth table.
+const row000 000
+gate eq000 EQ window row000
+gate check000 AND primed eq000
+sampled filtered majority 0 when check000
+const row001 001
+gate eq001 EQ window row001
+gate check001 AND primed eq001
+sampled filtered majority 0 when check001
+const row010 010
+gate eq010 EQ window row010
+gate check010 AND primed eq010
+sampled filtered majority 0 when check010
+const row011 011
+gate eq011 EQ window row011
+gate check011 AND primed eq011
+sampled filtered majority 1 when check011
+const row100 100
+gate eq100 EQ window row100
+gate check100 AND primed eq100
+sampled filtered majority 0 when check100
+const row101 101
+gate eq101 EQ window row101
+gate check101 AND primed eq101
+sampled filtered majority 1 when check101
+const row110 110
+gate eq110 EQ window row110
+gate check110 AND primed eq110
+sampled filtered majority 1 when check110
+const row111 111
+gate eq111 EQ window row111
+gate check111 AND primed eq111
+sampled filtered majority 1 when check111
+probe tick serial primed window majority filtered

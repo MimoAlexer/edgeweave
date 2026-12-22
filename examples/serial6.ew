@@ -1,0 +1,10 @@
+# Six stages, one serial test point. A nonzero initial state repeats in 63 ticks.
+clock tick 2 first 4
+dff q next tick init 000001
+gate lo XOR q[0] q[1]
+gate hi XOR q[4] q[5]
+gate feedback XOR lo hi
+gate next CAT feedback q[5:1]
+gate serial BUF q[0]
+probe serial
+until 35

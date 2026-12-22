@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1100" viewBox="0 0 1500 1100" role="img" aria-labelledby="title description">
+<title id="title">One pair caused 75.9% of the squared error</title>
+<desc id="description">All signed eight-bit fractions with seven fractional bits. Minus one times minus one wraps to minus one. Clipping that one result lowers the sum of squared errors from 86,357 to 20,822. Rounding and clipping lowers it to 5,462.</desc>
+<rect x="0" y="0" width="1500.0000" height="1100" fill="#FCFBF7"/>
+<text x="66" y="51" fill="#006D68" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="21">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="64" y="124" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="54">One pair caused 75.9% of the squared error</text>
+<text x="66" y="177" fill="#47616D" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="28">All 65,536 ordered pairs of signed eight-bit fractions. One output step equals 1/128.</text>
+<rect x="66" y="220" width="1368.0000" height="202" fill="#E4EDEE"/>
+<text x="285" y="267" fill="#102D3B" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="21">EXACT PRODUCT</text>
+<text x="285" y="337" fill="#102D3B" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="50">−1 × −1 = +1</text>
+<text x="285" y="385" fill="#47616D" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="24">One step above the maximum</text>
+<text x="750" y="267" fill="#B34221" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="21">WRAPPED RESULT</text>
+<text x="750" y="337" fill="#B34221" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="50">−1</text>
+<text x="750" y="385" fill="#47616D" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="24">Wrong by 256 steps</text>
+<text x="1215" y="267" fill="#006D68" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="21">CLIPPED RESULT</text>
+<text x="1215" y="337" fill="#006D68" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="50">127/128</text>
+<text x="1215" y="385" fill="#47616D" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="24">Wrong by one step</text>
+<rect x="517" y="253" width="2.0000" height="136" fill="#B6C9CE"/>
+<rect x="982" y="253" width="2.0000" height="136" fill="#B6C9CE"/>
+<text x="66" y="493" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="38">Sum of squared errors</text>
+<text x="1434" y="493" fill="#47616D" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="23">Measured in squared output steps</text>
+<text x="66" y="591" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="30">Floor and wrap</text>
+<rect x="388" y="540" width="903.0000" height="78" fill="#E4EDEE"/>
+<rect x="388" y="540" width="903.0000" height="78" fill="#006D68"/>
+<rect x="388" y="540" width="685.2833" height="78" fill="#B34221"/>
+<text x="730.6416387785588" y="589" fill="#FFFFFF" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="27">65,536 from one pair</text>
+<text x="1182.141638778559" y="589" fill="#FFFFFF" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="27">20,821</text>
+<text x="1434" y="591" fill="#102D3B" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="32">86,357</text>
+<text x="66" y="712" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="30">Floor and clip</text>
+<rect x="388" y="661" width="903.0000" height="78" fill="#E4EDEE"/>
+<rect x="388" y="661" width="217.7272" height="78" fill="#006D68"/>
+<text x="1434" y="712" fill="#102D3B" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="32">20,822</text>
+<text x="66" y="833" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="30">Round and clip</text>
+<rect x="388" y="782" width="903.0000" height="78" fill="#E4EDEE"/>
+<rect x="388" y="782" width="57.1139" height="78" fill="#006D68"/>
+<text x="1434" y="833" fill="#102D3B" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="32">5,462</text>
+<rect x="66" y="913" width="1368.0000" height="2" fill="#B6C9CE"/>
+<text x="66" y="977" fill="#102D3B" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="31">Clipping changes just one result. Its squared error falls from 65,536 to 1.</text>
+<text x="66" y="1035" fill="#47616D" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="25">Rounding to the nearest step cuts the remaining total by another 73.8%. Ties go to the even code.</text>
+</svg>

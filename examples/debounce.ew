@@ -1,0 +1,22 @@
+# A five-bit input filter qualifies after 31 consecutive high samples.
+# Once high, ready must stay high as long as the button stays down.
+clock tick 5
+input button 0
+const one 00001
+const limit 11111
+gate release NOT button
+gate ready EQ count limit
+gate increment ADD count one
+
+# Indexed by ready. Hold the count at 31 until a synchronous reset.
+rom freeze ready 0 1
+gate next MUX freeze increment count
+dff count next tick init 00000 reset release 00000
+
+# Check the next state chosen while an already-qualified button stays down.
+gate stay AND ready button
+gate retained EQ next limit
+gate losing NOT retained
+gate drop AND stay losing
+sampled count drop 0
+probe button count ready drop

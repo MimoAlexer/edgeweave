@@ -1,0 +1,19 @@
+# Four-bit registered datapath. The longest capture path takes 9 ns.
+clock clk 10
+input data[3:0] 0010
+input offset[3:0] 0001
+input enable 1
+dff source[3:0] data clk init 0000 after 2
+gate sum ADD source offset after 4
+gate shifted SHL sum 1 after 1
+gate next MUX enable source shifted after 2
+dff out[3:0] next clk init 0000 after 3
+at 20 data 1111
+probe clk data source sum shifted next out
+expect 7 next 0010
+expect 10 out 0000
+expect 13 out 0010
+expect 19 next 0110
+expect 33 out 0110
+expect 53 out 0000
+until 60

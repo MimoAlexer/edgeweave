@@ -1,0 +1,10 @@
+# Three-way vote. An output is determinate whenever two known votes agree.
+input a 0
+input b 0
+input c 0
+gate ab AND a b
+gate ac AND a c
+gate bc AND b c
+gate either OR ab ac
+gate vote OR either bc
+probe a b c vote

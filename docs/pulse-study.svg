@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="998" viewBox="0 0 1440 998" role="img" aria-labelledby="title desc">
+<title id="title">Three buffers in reverse order remove a 50 nanosecond pulse</title>
+<desc id="desc">Both paths delay an isolated edge by fourteen nanoseconds. The three nanosecond buffer fills a short gap. A ten nanosecond buffer at the end passes a fifty nanosecond high. A ten nanosecond buffer at the start rejects every high.</desc>
+<rect x="0" y="0" width="1440" height="998" fill="#FAFAF6"/>
+<text x="68" y="54" fill="#006E69" font-size="19" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">EDGEWEAVE    /    DIGITAL LOGIC EXPERIMENT</text>
+<text x="68" y="122" fill="#0D3040" font-size="53" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Reverse three buffers. Lose a 50 ns pulse.</text>
+<text x="68" y="168" fill="#526772" font-size="25" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Both paths delay a single edge by 14 ns. A train of short pulses reveals the difference.</text>
+<text x="68" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Time (ns)</text>
+<text x="288.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">80</text>
+<path d="M288.0 251 L288.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="423.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">90</text>
+<path d="M423.0 251 L423.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="558.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">100</text>
+<path d="M558.0 251 L558.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="693.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">110</text>
+<path d="M693.0 251 L693.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="828.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">120</text>
+<path d="M828.0 251 L828.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="963.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">130</text>
+<path d="M963.0 251 L963.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="1098.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">140</text>
+<path d="M1098.0 251 L1098.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="1233.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">150</text>
+<path d="M1233.0 251 L1233.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="1368.0" y="236" fill="#526772" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">160</text>
+<path d="M1368.0 251 L1368.0 743" stroke="#D4E1E1" stroke-width="2"/>
+<text x="68" y="338" fill="#0D3040" font-size="24" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Input</text>
+<text x="68" y="369" fill="#526772" font-size="20" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Five of 11 pulses</text>
+<path d="M288.0 372 L1368.0 372" stroke="#D4E1E1" stroke-width="2"/>
+<path d="M288.0 372 H369.0 V314 H463.5 V372 H490.5 V314 H571.5 V372 H625.5 V314 H693.0 V372 H760.5 V314 H855.0 V372 H936.0 V314 H1044.0 V372 H1368.0 V372 H288.0 Z" fill="#DAE6EB"/>
+<path d="M288.0 372 H369.0 V314 H463.5 V372 H490.5 V314 H571.5 V372 H625.5 V314 H693.0 V372 H760.5 V314 H855.0 V372 H936.0 V314 H1044.0 V372 H1368.0" fill="none" stroke="#0D3040" stroke-width="4" stroke-linejoin="round"/>
+<text x="68" y="461" fill="#006E69" font-size="24" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">After 1 → 3 ns</text>
+<text x="68" y="492" fill="#526772" font-size="20" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Two pulses join</text>
+<path d="M288.0 495 L1368.0 495" stroke="#D4E1E1" stroke-width="2"/>
+<path d="M288.0 437 H315.0 V495 H423.0 V437 H625.5 V495 H679.5 V437 H747.0 V495 H814.5 V437 H909.0 V495 H990.0 V437 H1098.0 V495 H1368.0 V495 H288.0 Z" fill="#C8EBE4"/>
+<path d="M288.0 437 H315.0 V495 H423.0 V437 H625.5 V495 H679.5 V437 H747.0 V495 H814.5 V437 H909.0 V495 H990.0 V437 H1098.0 V495 H1368.0" fill="none" stroke="#006E69" stroke-width="4" stroke-linejoin="round"/>
+<text x="68" y="584" fill="#006E69" font-size="24" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">1 → 3 → 10 ns</text>
+<text x="68" y="615" fill="#526772" font-size="20" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Output</text>
+<path d="M288.0 618 L1368.0 618" stroke="#D4E1E1" stroke-width="2"/>
+<path d="M288.0 618 H558.0 V560 H1233.0 V618 H1368.0 V618 H288.0 Z" fill="#BFE7DF"/>
+<path d="M288.0 618 H558.0 V560 H1233.0 V618 H1368.0" fill="none" stroke="#006E69" stroke-width="4" stroke-linejoin="round"/>
+<text x="68" y="707" fill="#B53A1A" font-size="24" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">10 → 3 → 1 ns</text>
+<text x="68" y="738" fill="#526772" font-size="20" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Output</text>
+<path d="M288.0 741 L1368.0 741" stroke="#D4E1E1" stroke-width="2"/>
+<path d="M288.0 741 H1368.0 V741 H288.0 Z" fill="#F3DDCF"/>
+<path d="M288.0 741 H1368.0" fill="none" stroke="#B53A1A" stroke-width="4" stroke-linejoin="round"/>
+<rect x="466.5" y="315" width="21.0" height="55" fill="#F6C6AE"/>
+<text x="477.0" y="289" fill="#B53A1A" font-size="21" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">2 ns gap</text>
+<path d="M477.0 297 L477.0 325" stroke="#B53A1A" stroke-width="3"/>
+<text x="524.25" y="474" fill="#006E69" font-size="22" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">15 ns high</text>
+<text x="895.5" y="598" fill="#006E69" font-size="25" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">50 ns high</text>
+<text x="895.5" y="722" fill="#B53A1A" font-size="25" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0 ns high</text>
+<path d="M68 781 L1372 781" stroke="#B7CBCD" stroke-width="2"/>
+<text x="68" y="829" fill="#006E69" font-size="23" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">With 10 ns last</text>
+<text x="314" y="829" fill="#0D3040" font-size="23" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">The 3 ns buffer fills the 2 ns gap. The 10 ns buffer then fills the later gaps.</text>
+<text x="68" y="877" fill="#B53A1A" font-size="23" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">With 10 ns first</text>
+<text x="314" y="877" fill="#0D3040" font-size="23" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Even the longest input pulse lasts only 8 ns. The first buffer rejects all 11.</text>
+<text x="68" y="946" fill="#526772" font-size="21" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Integer-time simulation with inertial delays. The chart shows 80–160 ns of the same input sequence.</text>
+</svg>

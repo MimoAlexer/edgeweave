@@ -1,0 +1,18 @@
+# Eight-bit arithmetic and logic unit. Run with --vectors examples/alu.csv
+# op 00 adds, 01 subtracts, 10 ANDs, 11 XORs.
+input left[7:0] 00000000
+input right[7:0] 00000000
+input op[1:0] 00
+const zero[7:0] 00000000
+
+gate sum ADD left right
+gate difference SUB left right
+gate intersection AND left right
+gate parity XOR left right
+gate arithmetic MUX op[0] sum difference
+gate logic MUX op[0] intersection parity
+gate result MUX op[1] arithmetic logic
+gate equal EQ left right
+gate is_zero EQ result zero
+
+probe left right op result equal is_zero

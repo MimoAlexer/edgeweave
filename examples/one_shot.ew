@@ -1,0 +1,12 @@
+# Once the first edge has passed, neither guard can fire again.
+clock tick 5
+input choice 0
+const on 1
+dff spent on tick init 0
+gate first NOT spent
+gate low NOT choice
+gate left AND first low
+gate right AND first choice
+sampled spent choice 0 when left
+sampled spent choice 1 when right
+probe choice spent left right

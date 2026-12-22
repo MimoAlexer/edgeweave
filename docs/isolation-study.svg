@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1140" viewBox="0 0 1520 1140" role="img" aria-labelledby="title description">
+<title id="title">50% idle. 48% more toggles or 50% fewer.</title>
+<desc id="description">Moving the output mask to the inputs of an 8-bit multiplier. Compared with masking the output, gate transitions rise by 48 percent with alternating idle samples but fall by 50 percent with 128 consecutive idle samples.</desc>
+<rect x="0.000" y="0" width="1520.000" height="1140" fill="#FCFBF7"/>
+<text x="66" y="52" fill="#006D68" font-size="21" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="64" y="123" fill="#102D3B" font-size="56" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">50% idle. 48% more toggles or 50% fewer.</text>
+<text x="66" y="179" fill="#47616D" font-size="28" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Move 16 masking gates from a multiplier’s output to its inputs. Both circuits have 385 gates.</text>
+<text x="66" y="260" fill="#102D3B" font-size="25" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Sample pattern</text>
+<text x="761" y="260" fill="#102D3B" font-size="26" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Change in gate transitions</text>
+<text x="1454" y="260" fill="#102D3B" font-size="24" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">Offsets with fewer</text>
+<text x="391" y="311" fill="#47616D" font-size="22" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−50%</text>
+<rect x="390.000" y="329" width="2.000" height="584" fill="#CAD9DB"/>
+<text x="576" y="311" fill="#47616D" font-size="22" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−25%</text>
+<rect x="575.000" y="329" width="2.000" height="584" fill="#CAD9DB"/>
+<text x="761" y="311" fill="#47616D" font-size="22" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<rect x="760.000" y="329" width="2.000" height="584" fill="#47616D"/>
+<text x="946" y="311" fill="#47616D" font-size="22" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">+25%</text>
+<rect x="945.000" y="329" width="2.000" height="584" fill="#CAD9DB"/>
+<text x="1131" y="311" fill="#47616D" font-size="22" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">+50%</text>
+<rect x="1130.000" y="329" width="2.000" height="584" fill="#CAD9DB"/>
+<text x="66" y="374" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">1 on, 1 off</text>
+<rect x="761.000" y="344" width="354.867" height="40" fill="#B34221"/>
+<text x="1102.8666271487848" y="373" fill="#FFFFFF" font-size="24" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">+47.95%</text>
+<text x="1454" y="374" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">0 of 2</text>
+<text x="66" y="447" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">2 on, 2 off</text>
+<rect x="760.488" y="417" width="0.512" height="40" fill="#006D68"/>
+<text x="781" y="446" fill="#006D68" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−0.07%</text>
+<text x="1454" y="447" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">1 of 4</text>
+<text x="66" y="520" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">4 on, 4 off</text>
+<rect x="575.361" y="490" width="185.639" height="40" fill="#006D68"/>
+<text x="588.361227296971" y="519" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−25.09%</text>
+<text x="1454" y="520" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">8 of 8</text>
+<text x="66" y="593" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">8 on, 8 off</text>
+<rect x="480.847" y="563" width="280.153" height="40" fill="#006D68"/>
+<text x="493.84720632093735" y="592" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−37.86%</text>
+<text x="1454" y="593" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">16 of 16</text>
+<text x="66" y="666" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">16 on, 16 off</text>
+<rect x="433.090" y="636" width="327.910" height="40" fill="#006D68"/>
+<text x="446.09048162778987" y="665" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−44.31%</text>
+<text x="1454" y="666" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">32 of 32</text>
+<text x="66" y="739" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">32 on, 32 off</text>
+<rect x="409.086" y="709" width="351.914" height="40" fill="#006D68"/>
+<text x="422.0856467913536" y="738" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−47.56%</text>
+<text x="1454" y="739" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">64 of 64</text>
+<text x="66" y="812" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">64 on, 64 off</text>
+<rect x="397.051" y="782" width="363.949" height="40" fill="#006D68"/>
+<text x="410.0514157006149" y="811" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−49.18%</text>
+<text x="1454" y="812" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">128 of 128</text>
+<text x="66" y="885" fill="#102D3B" font-size="27" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">128 on, 128 off</text>
+<rect x="391.026" y="855" width="369.974" height="40" fill="#006D68"/>
+<text x="404.02632213131005" y="884" fill="#FFFFFF" font-size="24" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">−50.00%</text>
+<text x="1454" y="885" fill="#102D3B" font-size="27" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">256 of 256</text>
+<rect x="66.000" y="947" width="1388.000" height="2" fill="#CAD9DB"/>
+<text x="66" y="1003" fill="#102D3B" font-size="31" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">At two on and two off, the average hides three losing offsets out of four.</text>
+<text x="66" y="1060" fill="#47616D" font-size="25" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Each run cycles through 0 to 255 at a fixed gain of 85. Bars compare totals over all starting offsets.</text>
+<text x="66" y="1101" fill="#47616D" font-size="24" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">The simulator counts settled gate-output changes. Actual energy use depends on the hardware.</text>
+</svg>

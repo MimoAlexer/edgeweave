@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1350" viewBox="0 0 1500 1350" role="img" aria-labelledby="title description">
+<title id="title">Same output, wrong address</title>
+<desc id="description">An address error shifts a four-cell RAM scan by two positions forever without changing its sampled output. A flipped bit in cell 2 changes the read value at 10 ns and the registered output at 12 ns.</desc>
+<rect x="0.00" y="0.00" width="1500.00" height="1350.00" fill="#FCFBF7"/>
+<text x="66.0" y="55.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="141.0" font-size="73" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Same output, wrong address</text>
+<text x="66.0" y="200.0" font-size="27" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">A scanner steps through four RAM cells storing 0, 1, 0, 1. It samples each cell two ns later.</text>
+<text x="66.0" y="281.0" font-size="33" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Flip the upper address bit</text>
+<text x="66.0" y="327.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">The scanner stays two cells ahead. Both outputs keep alternating in sync.</text>
+<rect x="325.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="326.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<rect x="525.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="526.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">5</text>
+<rect x="605.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="606.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">7</text>
+<rect x="725.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="726.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">10</text>
+<rect x="805.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="806.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">12</text>
+<rect x="925.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="926.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">15</text>
+<rect x="1005.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="1006.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">17</text>
+<rect x="1125.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="1126.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">20</text>
+<rect x="1205.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="1206.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">22</text>
+<rect x="1325.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="1326.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">25</text>
+<rect x="1405.30" y="366.00" width="1.40" height="271.00" fill="#CDDBDB"/>
+<text x="1406.0" y="669.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">27</text>
+<text x="65.0" y="669.0" font-size="22" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Time in ns</text>
+<text x="66.0" y="406.0" font-size="24" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Address</text>
+<path d="M326,397 l10,-21 H516 l10,21 l-10,21 H336 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="426.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M526,397 l10,-21 H716 l10,21 l-10,21 H536 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="626.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M726,397 l10,-21 H916 l10,21 l-10,21 H736 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="826.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M926,397 l10,-21 H1116 l10,21 l-10,21 H936 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="1026.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">3</text>
+<path d="M1126,397 l10,-21 H1316 l10,21 l-10,21 H1136 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="1226.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M1326,397 l10,-21 H1396 l10,21 l-10,21 H1336 Z" stroke="#006D68" stroke-width="3" fill="#FCFBF7"/>
+<text x="1366.0" y="406.0" font-size="25" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">1</text>
+<text x="66.0" y="470.0" font-size="24" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">With error</text>
+<path d="M326,461 l10,-21 H516 l10,21 l-10,21 H336 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="426.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M526,461 l10,-21 H716 l10,21 l-10,21 H536 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="626.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">3</text>
+<path d="M726,461 l10,-21 H916 l10,21 l-10,21 H736 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="826.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M926,461 l10,-21 H1116 l10,21 l-10,21 H936 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="1026.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M1126,461 l10,-21 H1316 l10,21 l-10,21 H1136 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="1226.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M1326,461 l10,-21 H1396 l10,21 l-10,21 H1336 Z" stroke="#B34221" stroke-width="3" fill="#FCFBF7"/>
+<text x="1366.0" y="470.0" font-size="25" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">3</text>
+<text x="66.0" y="545.0" font-size="24" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Output</text>
+<polyline points="326,551 606,551 606,517 806,517 806,551 1006,551 1006,517 1206,517 1206,551 1406,551 1406,517 1406,517" fill="none" stroke="#006D68" stroke-width="6" stroke-linejoin="miter"/>
+<text x="66.0" y="613.0" font-size="24" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">With error</text>
+<polyline points="326,619 606,619 606,585 806,585 806,619 1006,619 1006,585 1206,585 1206,619 1406,619 1406,585 1406,585" fill="none" stroke="#B34221" stroke-width="6" stroke-linejoin="miter"/>
+<rect x="66.00" y="705.00" width="1368.00" height="2.00" fill="#CDDBDB"/>
+<text x="66.0" y="765.0" font-size="33" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Flip the stored bit in cell 2</text>
+<text x="66.0" y="811.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Now the RAM read differs at 10 ns and the sampled output at 12 ns. Shading marks the gaps.</text>
+<rect x="726.00" y="853.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="766.00" y="853.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="806.00" y="853.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="846.00" y="853.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="886.00" y="853.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="806.00" y="991.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="846.00" y="991.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="886.00" y="991.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="926.00" y="991.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="966.00" y="991.00" width="40.00" height="123.00" fill="#F9E3D8"/>
+<rect x="325.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="326.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<rect x="525.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="526.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">5</text>
+<rect x="605.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="606.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">7</text>
+<rect x="725.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="726.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">10</text>
+<rect x="805.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="806.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">12</text>
+<rect x="925.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="926.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">15</text>
+<rect x="1005.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="1006.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">17</text>
+<rect x="1125.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="1126.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">20</text>
+<rect x="1205.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="1206.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">22</text>
+<rect x="1325.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="1326.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">25</text>
+<rect x="1405.30" y="846.00" width="1.40" height="277.00" fill="#CDDBDB"/>
+<text x="1406.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">27</text>
+<text x="65.0" y="1155.0" font-size="22" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Time in ns</text>
+<text x="66.0" y="892.0" font-size="24" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">RAM read</text>
+<polyline points="326,898 526,898 526,864 726,864 726,898 926,898 926,864 1126,864 1126,898 1326,898 1326,864 1406,864" fill="none" stroke="#006D68" stroke-width="6" stroke-linejoin="miter"/>
+<text x="66.0" y="956.0" font-size="24" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">With error</text>
+<polyline points="326,962 526,962 526,928 1126,928 1126,962 1326,962 1326,928 1406,928" fill="none" stroke="#B34221" stroke-width="6" stroke-linejoin="miter"/>
+<text x="66.0" y="1030.0" font-size="24" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Output</text>
+<polyline points="326,1036 606,1036 606,1002 806,1002 806,1036 1006,1036 1006,1002 1206,1002 1206,1036 1406,1036 1406,1002 1406,1002" fill="none" stroke="#006D68" stroke-width="6" stroke-linejoin="miter"/>
+<text x="66.0" y="1094.0" font-size="24" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">With error</text>
+<polyline points="326,1100 606,1100 606,1066 1206,1066 1206,1100 1406,1100 1406,1066 1406,1066" fill="none" stroke="#B34221" stroke-width="6" stroke-linejoin="miter"/>
+<rect x="66.00" y="1190.00" width="1368.00" height="2.00" fill="#CDDBDB"/>
+<text x="66.0" y="1246.0" font-size="31" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Of 508 possible changes, 12 stay invisible at the sampled output forever.</text>
+<text x="66.0" y="1300.0" font-size="21" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Every phase and every other seven-bit state checked  /  Cell 0 refreshed on each rise  /  examples/scan4.ew</text>
+</svg>

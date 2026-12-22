@@ -1,0 +1,16 @@
+# The slow directions cancel in one path and line up in the other.
+input a 0
+gate skew BUF a after 3/8
+gate straight BUF skew after 8/3
+gate inverted NOT skew after 8/3
+at 20 a 1
+at 50 a 0
+probe a skew straight inverted
+
+always 11 30 straight 0
+always 31 60 straight 1
+always 61 70 straight 0
+always 16 25 inverted 1
+always 26 65 inverted 0
+always 66 70 inverted 1
+until 70

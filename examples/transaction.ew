@@ -1,0 +1,22 @@
+# One toggle signals one word. The data is valid on the accepting edge.
+clock tick 5
+input request 0
+input payload xx
+gate arrived BUF request after 2
+dff prev arrived tick init 0
+gate take XOR arrived prev
+dff word payload tick init 00 enable take
+at 3 request 1
+at 5 payload 10
+at 6 payload xx
+probe arrived prev take payload word
+
+# The register takes one word at 5 ns. Its old value is still visible.
+sample_known word payload when take
+sampled word[1] word 00 when take
+sampled word payload 1? when take
+# Idle transfers need no data and leave the register unchanged.
+sampled word payload xx when prev
+always 3 25 take 0
+expect 5 word[1] 1
+until 25

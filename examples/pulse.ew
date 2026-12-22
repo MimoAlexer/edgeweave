@@ -1,0 +1,25 @@
+# Compare a 3 ns inertial buffer with a DFF that delivers each sample
+# 6 ns later. The 2 ns pulse is filtered, the 3 ns pulse passes.
+input request 0
+clock tick 2
+gate filtered BUF request after 3
+dff sampled request tick init 0 after 6
+at 5 request 1
+at 7 request 0
+at 10 request 1
+at 13 request 0
+at 20 request 1
+at 25 request 0
+probe request filtered sampled
+expect 0 filtered x
+expect 3 filtered 0
+expect 8 filtered 0
+expect 12 sampled 1
+expect 13 filtered 1
+expect 16 filtered 0
+expect 20 sampled 0
+expect 23 filtered 1
+expect 28 filtered 0
+expect 28 sampled 1
+expect 32 sampled 0
+until 34

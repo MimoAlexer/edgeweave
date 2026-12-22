@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1320" viewBox="0 0 1500 1320" role="img" aria-labelledby="title description">
+<title id="title">Two samples catch all 24 errors</title>
+<desc id="description">Visibility of injected errors on a serial output. Sampling at 27 ns first requires two extra observations. Sampling at 31 and 35 ns covers alternate bit positions and detects every injection.</desc>
+<rect x="0.0" y="0.0" width="1500.0" height="1320.0" fill="#FCFBF7"/>
+<text x="65.0" y="54.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="141.0" font-size="68" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Two samples catch all 24 errors</text>
+<text x="65.0" y="201.0" font-size="30" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">A six-bit register shifts one bit every 4 ns. Flip one bit at 0, 1, 2 or 3 ns.</text>
+<text x="65.0" y="251.0" font-size="28" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">A dot means the serial output reveals all four flips of that bit at the sample time.</text>
+<text x="65.0" y="340.0" font-size="25" fill="#47616D" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Flipped bit</text>
+<text x="828.0" y="304.0" font-size="23" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Sample time in nanoseconds</text>
+<text x="292.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">3</text>
+<rect x="228.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="228.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="228.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="228.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="228.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="228.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="292.0" cy="803.0" r="21" fill="#102D3B"/>
+<text x="426.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">7</text>
+<rect x="362.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="362.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="362.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="362.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="362.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="426.0" cy="725.0" r="21" fill="#102D3B"/>
+<rect x="362.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<text x="560.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">11</text>
+<rect x="496.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="496.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="496.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="496.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="560.0" cy="647.0" r="21" fill="#102D3B"/>
+<rect x="496.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="496.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<text x="694.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">15</text>
+<rect x="630.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="630.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="630.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="694.0" cy="569.0" r="21" fill="#102D3B"/>
+<rect x="630.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="630.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="630.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<text x="828.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">19</text>
+<rect x="764.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="764.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="828.0" cy="491.0" r="21" fill="#102D3B"/>
+<rect x="764.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="764.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="764.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="764.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<text x="962.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">23</text>
+<rect x="898.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="962.0" cy="413.0" r="21" fill="#102D3B"/>
+<rect x="898.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="898.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="898.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="898.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="898.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<text x="1096.0" y="349.0" font-size="27" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">27</text>
+<rect x="1032.0" y="377.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="1096.0" cy="413.0" r="21" fill="#102D3B"/>
+<rect x="1032.0" y="455.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="1096.0" cy="491.0" r="21" fill="#102D3B"/>
+<rect x="1032.0" y="533.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="1032.0" y="611.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<rect x="1032.0" y="689.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="1096.0" cy="725.0" r="21" fill="#102D3B"/>
+<rect x="1032.0" y="767.0" width="128.0" height="72.0" fill="#EDF1F1"/>
+<circle cx="1096.0" cy="803.0" r="21" fill="#102D3B"/>
+<text x="1230.0" y="349.0" font-size="27" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">31</text>
+<rect x="1166.0" y="377.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1166.0" y="455.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1230.0" cy="491.0" r="21" fill="#006D68"/>
+<rect x="1166.0" y="533.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1166.0" y="611.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1230.0" cy="647.0" r="21" fill="#006D68"/>
+<rect x="1166.0" y="689.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1166.0" y="767.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1230.0" cy="803.0" r="21" fill="#006D68"/>
+<rect x="1166.0" y="368.0" width="128.0" height="6.0" fill="#006D68"/>
+<text x="1364.0" y="349.0" font-size="27" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">35</text>
+<rect x="1300.0" y="377.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1364.0" cy="413.0" r="21" fill="#006D68"/>
+<rect x="1300.0" y="455.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1300.0" y="533.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1364.0" cy="569.0" r="21" fill="#006D68"/>
+<rect x="1300.0" y="611.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1300.0" y="689.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<circle cx="1364.0" cy="725.0" r="21" fill="#006D68"/>
+<rect x="1300.0" y="767.0" width="128.0" height="72.0" fill="#D9EFE9"/>
+<rect x="1300.0" y="368.0" width="128.0" height="6.0" fill="#006D68"/>
+<text x="168.0" y="423.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[5]</text>
+<text x="168.0" y="501.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[4]</text>
+<text x="168.0" y="579.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[3]</text>
+<text x="168.0" y="657.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[2]</text>
+<text x="168.0" y="735.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[1]</text>
+<text x="168.0" y="813.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[0]</text>
+<text x="65.0" y="902.0" font-size="25" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Greedy</text>
+<rect x="228.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="362.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="496.0" y="862.0" width="128.0" height="60.0" fill="#B34221"/>
+<text x="560.0" y="902.0" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">11</text>
+<rect x="630.0" y="862.0" width="128.0" height="60.0" fill="#B34221"/>
+<text x="694.0" y="902.0" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">15</text>
+<rect x="764.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="898.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="1032.0" y="862.0" width="128.0" height="60.0" fill="#B34221"/>
+<text x="1096.0" y="902.0" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">27</text>
+<rect x="1166.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="1300.0" y="891.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<text x="65.0" y="972.0" font-size="25" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Minimum</text>
+<rect x="228.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="362.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="496.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="630.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="764.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="898.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="1032.0" y="961.0" width="128.0" height="2.0" fill="#DCE5E4"/>
+<rect x="1166.0" y="932.0" width="128.0" height="60.0" fill="#006D68"/>
+<text x="1230.0" y="972.0" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">31</text>
+<rect x="1300.0" y="932.0" width="128.0" height="60.0" fill="#006D68"/>
+<text x="1364.0" y="972.0" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">35</text>
+<text x="65.0" y="1051.0" font-size="30" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">27 ns catches 16 errors at once.</text>
+<text x="65.0" y="1095.0" font-size="27" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">But q[2] and q[3] never appear together. Each needs another sample.</text>
+<text x="65.0" y="1159.0" font-size="30" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">31 ns catches the even bits. 35 ns catches the odd bits.</text>
+<text x="65.0" y="1203.0" font-size="27" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Each sample covers 12 errors. Together they leave no gaps.</text>
+<rect x="65.0" y="1241.0" width="1370.0" height="2.0" fill="#DCE5E4"/>
+<text x="65.0" y="1289.0" font-size="23" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">One sample per selected column  /  Last nanosecond before each rise  /  examples/serial6.ew</text>
+</svg>

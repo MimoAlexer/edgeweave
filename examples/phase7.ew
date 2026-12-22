@@ -1,0 +1,16 @@
+# Four phase bits and three check bits. Each rising edge corrects a
+# single corrupted bit (if present), then advances the phase modulo 16.
+# Set --image mask=examples/trust.hex to regenerate parity without repair.
+clock tick 5
+dff q next tick init 0000000
+
+# XOR syndrome columns for data bits 0..3 are 3, 5, 6 and 7.
+# The check bits have columns 1, 2 and 4.
+rom expected q[3:0] 000 011 101 110 110 101 011 000 111 100 010 001 001 010 100 111
+gate syndrome XOR expected q[6:4]
+rom mask syndrome 0000 0000 0000 0001 0000 0010 0100 1000
+gate phase XOR q[3:0] mask
+
+# Encode phase + 1, storing the new parity above the new data.
+rom next phase 0110001 1010010 1100011 1100100 1010101 0110110 0000111 1111000 1001001 0101010 0011011 0011100 0101101 1001110 1111111 0000000
+probe q phase syndrome

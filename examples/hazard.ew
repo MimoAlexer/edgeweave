@@ -1,0 +1,15 @@
+# A signal OR its inverse should stay high. Delaying the inverse
+# creates a 3 ns low pulse when the input falls at 5 ns.
+input a 1
+gate inverse NOT a after 3
+gate y OR a inverse
+gate stable BUF y after 4
+at 5 a 0
+at 15 a 1
+probe a y stable
+expect 4 stable 1
+expect 5 y 0
+expect 7 y 0
+expect 8 y 1
+expect 9 stable 1
+until 20

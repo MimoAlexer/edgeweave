@@ -1,0 +1,16 @@
+# A two-request arbiter alternates priority on ties.
+clock tick 2
+input left 0
+input right 0
+gate either OR left right
+gate free_left NOT right
+gate free_right NOT left
+gate prefer_left NOT turn
+gate may_left OR free_left prefer_left
+gate may_right OR free_right turn
+gate choose_left AND left may_left
+gate choose_right AND right may_right
+dff grant_left choose_left tick init 0
+dff grant_right choose_right tick init 0
+dff turn choose_left tick init 0 enable either
+probe tick left right grant_left grant_right turn

@@ -1,0 +1,38 @@
+# Programmable CPU. Set --image instruction=examples/skip.hex to run an example.
+# With no program, every word is HALT.
+clock tick 5
+rom instruction pc fill 8 11100000 after 1
+
+# Decoder bits 6:5 select A's new value. Bits 4 and 3 write A and B.
+# Bit 2 decrements B, bit 1 tests B for a branch, bit 0 stops the PC.
+rom control instruction[7:5] 0010000 0001000 0110000 0001100 0000010 1010000 1110000 0000001 after 1
+const pc_one 001
+const one 00000001
+const zero 00000000
+const pad 000
+
+# Sequencer and branch logic.
+gate halted BUF control[0]
+gate running NOT halted
+gate empty EQ b zero
+gate nonzero NOT empty
+gate branch AND control[1] nonzero
+gate sequential ADD pc pc_one
+gate next_pc MUX branch sequential instruction[2:0]
+dff pc next_pc tick init 000 enable running
+
+# Eight-bit datapath. Arithmetic wraps modulo 256.
+gate immediate CAT pad instruction[4:0]
+gate sum_ab ADD a b
+gate sum_imm ADD a immediate
+gate xor_imm XOR a immediate
+gate low MUX control[5] immediate sum_ab
+gate high MUX control[5] sum_imm xor_imm
+gate next_a MUX control[6] low high
+gate decremented SUB b one
+gate next_b MUX control[2] immediate decremented
+dff a next_a tick init 00000000 enable control[4]
+dff b next_b tick init 00000000 enable control[3]
+probe tick pc instruction a b halted
+
+until 215

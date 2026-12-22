@@ -1,0 +1,7 @@
+# A 4 ns pulse repeats every 48 ns. Try a range of sampler offsets.
+clock pulse 44/4 first 1
+clock tick 25 first 8
+dff seen pulse tick init 0
+probe pulse tick seen
+eventually 0 1200 seen 1
+until 1200

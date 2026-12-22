@@ -1,0 +1,9 @@
+# Carry if at least two operands are high, even if the third is unknown.
+module full x y cin -> sum cout
+gate partial XOR x y
+gate sum XOR partial cin
+gate generated AND x y
+gate either OR x y
+gate passed AND either cin
+gate cout OR generated passed
+end

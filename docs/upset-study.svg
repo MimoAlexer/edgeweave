@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1300" viewBox="0 0 1500 1300" role="img" aria-labelledby="title description">
+<title id="title">Back in the loop, still out of step</title>
+<desc id="description">Six counters cycle through 16 phases. A single upset in a seven-bit Hamming counter is always repaired. Two simultaneous flips cause a persistent phase error in all 336 cases. Regenerating parity alone preserves the correct phase in 48 of these 336 cases.</desc>
+<rect x="0.00" y="0.00" width="1500.00" height="1300.00" fill="#FCFBF7"/>
+<text x="66.0" y="52.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="139.0" font-size="67" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Back in the loop, still out of step</text>
+<text x="66.0" y="195.0" font-size="30" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Every counter has 16 phases. Flip stored bits once, then keep the clock running.</text>
+<text x="66.0" y="242.0" font-size="30" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Does the disturbed counter ever match the undisturbed one on the same tick?</text>
+<rect x="66.00" y="286.00" width="33.00" height="27.00" fill="#006D68"/>
+<text x="113.0" y="309.0" font-size="26" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Exact recovery</text>
+<rect x="418.00" y="286.00" width="33.00" height="27.00" fill="#B34221"/>
+<text x="465.0" y="309.0" font-size="26" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Permanent phase shift</text>
+<rect x="915.00" y="286.00" width="33.00" height="27.00" fill="#687890"/>
+<text x="962.0" y="309.0" font-size="26" fill="#687890" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Different cycle</text>
+<text x="66.0" y="385.0" font-size="30" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">One flipped bit</text>
+<text x="531.0" y="385.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0%</text>
+<text x="865.0" y="385.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">50%</text>
+<text x="1199.0" y="385.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">100%</text>
+<text x="1432.0" y="385.0" font-size="24" fill="#47616D" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">Exact / trials</text>
+<rect x="66.00" y="403.00" width="1368.00" height="2.00" fill="#CCD9D9"/>
+<text x="66.0" y="458.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Binary count</text>
+<text x="477.0" y="458.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">4 bits</text>
+<rect x="531.00" y="428.00" width="668.00" height="42.00" fill="#B34221"/>
+<text x="865.0" y="457.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">100.0%</text>
+<text x="1432.0" y="458.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">0 / 64</text>
+<text x="66.0" y="527.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">One-hot ring</text>
+<text x="477.0" y="527.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">16 bits</text>
+<rect x="531.00" y="497.00" width="668.00" height="42.00" fill="#687890"/>
+<text x="865.0" y="526.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">100.0%</text>
+<text x="1432.0" y="527.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">0 / 256</text>
+<text x="66.0" y="596.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Ring with restart</text>
+<text x="477.0" y="596.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">16 bits</text>
+<rect x="531.00" y="566.00" width="41.75" height="42.00" fill="#006D68"/>
+<rect x="572.75" y="566.00" width="626.25" height="42.00" fill="#B34221"/>
+<text x="885.9" y="595.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">93.8%</text>
+<text x="1432.0" y="596.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">16 / 256</text>
+<text x="66.0" y="665.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Ring with priority</text>
+<text x="477.0" y="665.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">16 bits</text>
+<rect x="531.00" y="635.00" width="315.73" height="42.00" fill="#006D68"/>
+<text x="688.9" y="664.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">47.3%</text>
+<rect x="846.73" y="635.00" width="352.27" height="42.00" fill="#B34221"/>
+<text x="1022.9" y="664.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">52.7%</text>
+<text x="1432.0" y="665.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">121 / 256</text>
+<text x="66.0" y="734.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Regenerate parity</text>
+<text x="477.0" y="734.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">7 bits</text>
+<rect x="531.00" y="704.00" width="286.29" height="42.00" fill="#006D68"/>
+<text x="674.1" y="733.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">42.9%</text>
+<rect x="817.29" y="704.00" width="381.71" height="42.00" fill="#B34221"/>
+<text x="1008.1" y="733.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">57.1%</text>
+<text x="1432.0" y="734.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">48 / 112</text>
+<text x="66.0" y="803.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Correct one error</text>
+<text x="477.0" y="803.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">7 bits</text>
+<rect x="531.00" y="773.00" width="668.00" height="42.00" fill="#006D68"/>
+<text x="865.0" y="802.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">100.0%</text>
+<text x="1432.0" y="803.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">112 / 112</text>
+<text x="66.0" y="892.0" font-size="30" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Two simultaneous flips</text>
+<text x="531.0" y="892.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0%</text>
+<text x="865.0" y="892.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">50%</text>
+<text x="1199.0" y="892.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">100%</text>
+<text x="1432.0" y="892.0" font-size="24" fill="#47616D" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">Exact / trials</text>
+<rect x="66.00" y="910.00" width="1368.00" height="2.00" fill="#CCD9D9"/>
+<text x="66.0" y="965.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Regenerate parity</text>
+<text x="477.0" y="965.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">7 bits</text>
+<rect x="531.00" y="935.00" width="95.43" height="42.00" fill="#006D68"/>
+<rect x="626.43" y="935.00" width="572.57" height="42.00" fill="#B34221"/>
+<text x="912.7" y="964.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">85.7%</text>
+<text x="1432.0" y="965.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">48 / 336</text>
+<text x="66.0" y="1034.0" font-size="28" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Correct one error</text>
+<text x="477.0" y="1034.0" font-size="23" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">7 bits</text>
+<rect x="531.00" y="1004.00" width="668.00" height="42.00" fill="#B34221"/>
+<text x="865.0" y="1033.0" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">100.0%</text>
+<text x="1432.0" y="1034.0" font-size="27" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">0 / 336</text>
+<rect x="66.00" y="1082.00" width="1368.00" height="2.00" fill="#CCD9D9"/>
+<text x="66.0" y="1138.0" font-size="27" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">The seven-bit designs have the same 16-state cycle. Only the decoder table changes.</text>
+<text x="66.0" y="1184.0" font-size="27" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">A decoder that fixes every single flip follows the wrong phase after every double flip.</text>
+<text x="66.0" y="1246.0" font-size="22" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">All phases and bit choices counted equally within each bar  /  Zero delay  /  No further errors</text>
+</svg>

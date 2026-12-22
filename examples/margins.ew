@@ -1,0 +1,23 @@
+# The same source drives two registers with different clock-to-Q delays.
+clock tick 6
+input d 0
+dff launch d tick init 0
+dff queued d tick init 0 after 4
+dff direct launch tick init 0
+dff guarded queued tick init 0
+dff early queued tick init 0 edge falling
+
+# At 6 and 42 ns this XOR changes before and after the same clock edge.
+gate skew XOR d launch
+dff flag skew tick init 0
+at 6 d 1
+at 15 d 0
+at 28 d 1
+at 42 d 0
+at 56 d 1
+probe tick d launch queued skew flag direct guarded early
+expect 6 flag 1
+expect 6 skew 0
+expect 42 flag 1
+expect 42 skew 0
+until 56

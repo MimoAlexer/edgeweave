@@ -1,0 +1,24 @@
+# Rotate a signed coordinate pair by a quarter turn, scale by gain/128,
+# then round both components to nearest with ties to even. Use 0 <= gain <= 127.
+module scale axis factor -> result
+const pad 0000000
+const zero 000000
+gate p SMUL axis factor
+gate empty EQ p[5:0] zero
+gate sticky NOT empty
+gate up OR sticky p[7]
+gate increase AND p[6] up
+gate bump CAT pad increase
+gate result ADD p[14:7] bump
+end
+
+clock tick 1
+input gain 01000000
+const zero 00000000
+gate negative SUB zero gain
+# Negate the gain, since -(-128) cannot fit in a signed byte.
+use horizontal scale y negative -> next_x
+use vertical scale x gain -> next_y
+dff x next_x tick init 10000000
+dff y next_y tick init 01000000
+probe x y

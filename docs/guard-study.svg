@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1240" viewBox="0 0 1500 1240" role="img" aria-labelledby="title description">
+<title id="title">4,480 alarms. 3,360 wrong counts.</title>
+<desc id="description">A matrix compares all ordered pairs of different storage bits in an extended Hamming counter. Two overlapping errors raise an alarm. When either affects the extra parity bit, the count remains correct.</desc>
+<rect x="0.0" y="0.0" width="1500.0" height="1240.0" fill="#FCFBF7"/>
+<text x="66.0" y="54.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="141.0" font-size="68" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">4,480 alarms. 3,360 wrong counts.</text>
+<text x="66.0" y="201.0" font-size="29" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">A counter starts with one bad bit. A second flips before the first correction at 5 ns.</text>
+<text x="66.0" y="246.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Every colored square raised an alarm in all 80 trials. The color shows whether the count survived.</text>
+<text x="65.0" y="325.0" font-size="25" fill="#47616D" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">First bit</text>
+<text x="485.0" y="325.0" font-size="25" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Second bit</text>
+<text x="209.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[6]</text>
+<text x="135.0" y="444.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[6]</text>
+<text x="289.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[5]</text>
+<text x="135.0" y="524.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[5]</text>
+<text x="369.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[4]</text>
+<text x="135.0" y="604.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[4]</text>
+<text x="449.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[3]</text>
+<text x="135.0" y="684.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[3]</text>
+<text x="529.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[2]</text>
+<text x="135.0" y="764.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[2]</text>
+<text x="609.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[1]</text>
+<text x="135.0" y="844.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[1]</text>
+<text x="689.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">q[0]</text>
+<text x="135.0" y="924.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">q[0]</text>
+<text x="769.0" y="372.0" font-size="24" fill="#102D3B" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">ext</text>
+<text x="135.0" y="1004.0" font-size="24" fill="#102D3B" text-anchor="end" font-weight="700" font-family="DejaVu Sans,sans-serif">ext</text>
+<rect x="171.0" y="397.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="208.0" y="443.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="251.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="397.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="397.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,436 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="477.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="288.0" y="523.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="331.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="477.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="477.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,516 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="557.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="368.0" y="603.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="411.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="557.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="557.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,596 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="637.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="448.0" y="683.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="491.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="637.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="637.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,676 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="717.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="528.0" y="763.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="571.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="717.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="717.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,756 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="797.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="608.0" y="843.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="651.0" y="797.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="731.0" y="797.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,836 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="251.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="331.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="411.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="491.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="571.0" y="877.0" width="75.0" height="75.0" fill="#B34221"/>
+<rect x="651.0" y="877.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="688.0" y="923.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="731.0" y="877.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M749,916 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="171.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M189,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="251.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M269,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="331.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M349,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="411.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M429,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="491.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M509,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="571.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M589,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="651.0" y="957.0" width="75.0" height="75.0" fill="#006D68"/>
+<path d="M669,996 l13,13 l26,-30" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="731.0" y="957.0" width="75.0" height="75.0" fill="#DCE5E4"/>
+<text x="768.0" y="1003.0" font-size="26" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">–</text>
+<rect x="887.0" y="375.0" width="47.0" height="47.0" fill="#B34221"/>
+<text x="956.0" y="409.0" font-size="33" fill="#B34221" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Wrong count</text>
+<text x="887.0" y="474.0" font-size="35" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">3,360 schedules</text>
+<text x="887.0" y="525.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Both errors hit the seven-bit</text>
+<text x="887.0" y="564.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">code. The decoder chooses</text>
+<text x="887.0" y="603.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">a different phase.</text>
+<rect x="887.0" y="672.0" width="47.0" height="47.0" fill="#006D68"/>
+<path d="M898,696 l8,8 l17,-19" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+<text x="956.0" y="706.0" font-size="33" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Correct count</text>
+<text x="887.0" y="771.0" font-size="35" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">1,120 schedules</text>
+<text x="887.0" y="822.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">One error hits ext, the extra</text>
+<text x="887.0" y="861.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">parity bit. The decoder can</text>
+<text x="887.0" y="900.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">still correct the other bit.</text>
+<text x="887.0" y="995.0" font-size="24" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Gray cells omit same-bit pairs.</text>
+<rect x="66.0" y="1076.0" width="1368.0" height="2.0" fill="#DCE5E4"/>
+<text x="66.0" y="1135.0" font-size="29" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">Move the second flip to 5–9 ns. All 4,480 counts stay correct and no alarm fires.</text>
+<text x="66.0" y="1190.0" font-size="22" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">16 starting counts × 5 times per pair in each window  /  10 ns period  /  Zero delay  /  examples/guard8.ew</text>
+</svg>

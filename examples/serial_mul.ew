@@ -1,0 +1,54 @@
+# Unsigned 4x4 shift-and-add multiplier with a separate reference path.
+# A request is accepted on a rising edge when ready and start are high.
+# The result and done appear four rising edges later. Busy requests are ignored.
+clock tick 5
+input start 0
+input a 0000
+input b 0000
+const zero 000
+const one 001
+const four 100
+const nibble 0000
+const blank 00000000
+
+gate ready EQ remaining zero
+gate busy NOT ready
+gate load AND start ready
+gate last EQ remaining one
+gate reduced SUB remaining one
+gate progress MUX busy remaining reduced
+gate next_count MUX load progress four
+dff remaining next_count tick init 000
+dff done last tick init 0
+
+# Keep the next partial product aligned by shifting in opposite directions.
+gate extended CAT nibble a
+gate left SHL multiplicand 1
+gate right SHR multiplier 1
+gate next_left MUX load left extended
+gate next_right MUX load right b
+gate advance OR load busy
+dff multiplicand next_left tick init 00000000 enable advance
+dff multiplier next_right tick init 0000 enable advance
+
+gate addend MUX multiplier[0] blank multiplicand
+gate total ADD answer addend
+gate next_answer MUX load total blank
+dff answer next_answer tick init 00000000 enable advance
+
+# Every accepted request must complete exactly four edges later.
+dff accepted load tick init 0
+dff ago1 accepted tick init 0
+dff ago2 ago1 tick init 0
+dff ago3 ago2 tick init 0
+dff due ago3 tick init 0
+gate on_time EQ due done
+sampled done on_time 1
+
+# The independent single-step reference is never on the serial datapath.
+gate parallel UMUL a b
+dff reference parallel tick init 00000000 enable load
+gate matches EQ answer reference
+sampled done matches 1 when done
+sampled done ready 1 when done
+probe start a b ready remaining answer done

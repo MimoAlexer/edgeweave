@@ -1,0 +1,33 @@
+# Q1.7 fixed-point product. Each input byte represents a signed code / 128.
+# The product range after rescaling is -127..128 codes. Only +128 can overflow.
+module saturate_positive code -> byte
+gate overflow XOR code[8] code[7]
+const maximum 01111111
+gate byte MUX overflow code[7:0] maximum
+end
+
+input left 00000000
+input right 00000000
+gate product SMUL left right
+
+# The upper nine bits are the exact floor in output codes.
+gate floor9 BUF product[15:7]
+gate wrapped BUF floor9[7:0]
+use floor_clip saturate_positive floor9 -> clipped
+
+# At least half a code if product[6] is set. Round ties upward.
+const pad 00000000
+gate half_step CAT pad product[6]
+gate up9 ADD floor9 half_step
+use round_clip saturate_positive up9 -> half_up
+
+# At a tie, round up only when the lower of the two codes is odd.
+const zero 000000
+gate empty EQ product[5:0] zero
+gate sticky NOT empty
+gate choose_up OR sticky floor9[0]
+gate bump AND product[6] choose_up
+gate even_step CAT pad bump
+gate even9 ADD floor9 even_step
+use even_clip saturate_positive even9 -> even
+probe left right product wrapped clipped half_up even

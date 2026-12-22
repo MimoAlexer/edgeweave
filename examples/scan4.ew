@@ -1,0 +1,12 @@
+# Four one-bit cells, scanned cyclically. Refresh address zero on
+# the rise. On the fall, sample the cell picked by the new index.
+clock tick 3/2 first 5
+const one 01
+const first 00
+const clear 0
+const write 1
+gate next ADD slot one
+dff slot next tick init 00
+ram bank slot first clear write tick init 0 1 0 1
+dff echo bank tick init 0 edge falling
+probe slot bank echo

@@ -1,0 +1,73 @@
+# Four-entry synchronous FIFO, four bits per item.
+# A pop from an empty queue does nothing. A simultaneous pop frees space
+# for a push on the same edge, even when the queue was full.
+clock tick 5
+input push 0
+input pop 0
+input data 0000
+const zero 000
+const capacity 100
+const step 001
+const stride 01
+
+gate empty EQ count zero
+gate valid NOT empty
+gate full EQ count capacity
+gate room NOT full
+gate take AND pop valid
+gate space OR room take
+gate put AND push space
+
+# The pointers wrap naturally modulo four. Count needs three bits.
+gate next_read ADD rd stride
+gate next_write ADD wr stride
+dff rd next_read tick init 00 enable take
+dff wr next_write tick init 00 enable put
+gate increment ADD count step
+gate decrement SUB count step
+gate next_count MUX put decrement increment
+gate adjust XOR put take
+dff count next_count tick init 000 enable adjust
+
+# Front is valid only when valid=1. Last retains the last successful pop.
+ram front rd wr data put tick init xxxx xxxx xxxx xxxx
+dff last front tick init xxxx enable take
+probe tick push pop data count full valid rd wr front last
+
+# Fill the queue. Attempt to push 5 at 45 ns, then make room at 55 ns.
+at 1 push 1
+at 1 data 0001
+at 12 data 0010
+at 22 data 0011
+at 32 data 0100
+at 42 data 0101
+at 52 pop 1
+at 62 push 0
+# After the queue drains, push and pop together on an empty queue.
+at 112 push 1
+at 112 data 0110
+at 122 push 0
+
+expect 5 front 0001
+always 35 64 full 1
+expect 45 wr 00
+expect 45 front 0001
+expect 55 last 0001
+expect 55 front 0010
+expect 55 count 100
+expect 55 wr 01
+expect 65 last 0010
+expect 75 last 0011
+expect 85 last 0100
+expect 85 front 0101
+expect 95 last 0101
+always 95 114 valid 0
+expect 105 count 000
+expect 115 count 001
+expect 115 front 0110
+expect 115 last 0101
+expect 125 last 0110
+expect 125 count 000
+known 0 130 count
+respond rising full 10 30 full 0
+until 130

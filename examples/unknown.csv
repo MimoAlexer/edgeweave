@@ -1,0 +1,6 @@
+time_ns,drive.serial,expect.q3,expect.q2,expect.q1,expect.q0
+2,x,0,0,0,x
+6,1,0,0,x,1
+10,0,0,x,1,0
+14,1,x,1,0,1
+18,0,1,0,1,0

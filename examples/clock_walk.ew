@@ -1,0 +1,12 @@
+# A 4 ns pulse every 48 ns, never coincident with a sampling edge.
+clock pulse 44/4 first 1
+clock locked 24 first 8
+clock shifted 25 first 8
+dff miss pulse locked init 0
+dff seen pulse shifted init 0
+probe pulse locked shifted miss seen
+always 0 1158 miss 0
+expect 1058 seen 1
+expect 1108 seen 1
+expect 1158 seen 0
+until 1158

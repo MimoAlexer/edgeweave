@@ -1,0 +1,26 @@
+# Fixed-point feedback. Scale an 8-bit signed code by gain/128 each edge.
+# This example uses strictly contractive gains (-127 through +127).
+# Modes 00 nearest-even, 01 toward zero, 10 and 11 floor.
+clock tick 1
+input gain 11000000
+input mode 00
+const pad 0000000
+const zero6 000000
+gate product SMUL q gain
+gate low BUF product[14:7]
+gate empty EQ product[5:0] zero6
+gate sticky NOT empty
+gate up OR sticky low[0]
+gate round AND product[6] up
+gate rounded_bit CAT pad round
+gate nearest ADD low rounded_bit
+
+gate fractional OR sticky product[6]
+gate negative_tail AND product[15] fractional
+gate correction CAT pad negative_tail
+gate toward_zero ADD low correction
+
+gate choice MUX mode[0] nearest toward_zero
+gate next MUX mode[1] choice low
+dff q next tick init 10000000
+probe q

@@ -1,0 +1,12 @@
+# A synchronous decimal counter with active-high reset.
+clock tick 2
+input step 0
+input clear 0
+const one 0001
+const nine 1001
+const zero 0000
+gate increment ADD digit one
+gate wrap EQ digit nine
+gate next MUX wrap increment zero
+dff digit next tick init 0000 enable step reset clear 0000
+probe digit

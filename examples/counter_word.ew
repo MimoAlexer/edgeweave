@@ -1,0 +1,18 @@
+# The same enabled counter as counter.ew, using a four-bit register.
+clock tick 5
+input en 1
+input one[3:0] 0001
+dff q[3:0] next tick init 0000
+gate increment ADD q one
+gate next MUX en q increment
+
+at 25 en 0
+at 45 en 1
+probe tick en q
+expect 5 q 0001
+expect 35 q 0010
+expect 45 q 0011
+expect 55 q 0100
+expect 165 q 1111
+expect 175 q 0000
+until 180

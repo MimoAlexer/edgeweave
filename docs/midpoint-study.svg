@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1150" viewBox="0 0 1480 1150" role="img" aria-labelledby="title desc">
+<title id="title">Each shortcut misses 25% of the pairs</title>
+<desc id="desc">Out of 65,536 signed byte pairs, each shortcut fails on 16,384. Halving an overflowing sum misses by 128. Halving the two operands first misses by one when both are odd.</desc>
+<defs><pattern id="odd" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#E3EBEC"/><rect x="2" y="0" width="2" height="2" fill="#B34221"/></pattern></defs>
+<rect x="0" y="0" width="1480" height="1150" fill="#FCFBF7"/>
+<text x="66" y="51" font-size="20" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#006D68">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="64" y="120" font-size="55" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">Each shortcut misses 25% of the pairs</text>
+<text x="66" y="174" font-size="26" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">All 65,536 signed eight-bit input pairs. The exact average rounds down. Each square is one pair.</text>
+<text x="404" y="241" font-size="34" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">Add, then halve</text>
+<text x="404" y="283" font-size="25" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">The sum overflows</text>
+<text x="149" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">−128</text>
+<text x="133" y="838" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">−128</text>
+<text x="277" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">−64</text>
+<text x="133" y="710" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">−64</text>
+<text x="405" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">0</text>
+<text x="133" y="582" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">0</text>
+<text x="533" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">64</text>
+<text x="133" y="454" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">64</text>
+<text x="659" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">127</text>
+<text x="133" y="328" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">127</text>
+<text x="404" y="904" font-size="22" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">Left input</text>
+<text x="56" y="576" font-size="22" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D" transform="rotate(-90 56 576)">Right input</text>
+<text x="1108" y="241" font-size="34" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">Halve, then add</text>
+<text x="1108" y="283" font-size="25" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">Both inputs are odd</text>
+<text x="853" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">−128</text>
+<text x="837" y="838" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">−128</text>
+<text x="981" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">−64</text>
+<text x="837" y="710" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">−64</text>
+<text x="1109" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">0</text>
+<text x="837" y="582" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">0</text>
+<text x="1237" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">64</text>
+<text x="837" y="454" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">64</text>
+<text x="1363" y="866" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">127</text>
+<text x="837" y="328" font-size="20" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">127</text>
+<text x="1108" y="904" font-size="22" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D">Left input</text>
+<text x="760" y="576" font-size="22" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#47616D" transform="rotate(-90 760 576)">Right input</text>
+<g shape-rendering="crispEdges">
+<rect x="148" y="320" width="512" height="512" fill="#E3EBEC"/>
+<path d="M148 832h256v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2v-2h-2z" fill="#006D68"/><path d="M660 320h-254v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2v2h2z" fill="#B34221"/>
+<rect x="852" y="320" width="512" height="512" fill="url(#odd)"/>
+</g>
+<rect x="148" y="942" width="24" height="24" fill="#006D68"/>
+<text x="186" y="963" font-size="22" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">128 too high</text>
+<rect x="430" y="942" width="24" height="24" fill="#B34221"/>
+<text x="468" y="963" font-size="22" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">128 too low</text>
+<rect x="852" y="942" width="24" height="24" fill="#B34221"/>
+<text x="890" y="963" font-size="22" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">1 too low</text>
+<rect x="1134" y="942" width="24" height="24" fill="#E3EBEC"/>
+<text x="1172" y="963" font-size="22" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">Correct</text>
+<rect x="66" y="1005" width="1348" height="2" fill="#BECFCF"/>
+<text x="66" y="1061" font-size="32" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">The first shortcut has 128 times the mean absolute error.</text>
+<text x="66" y="1108" font-size="25" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">Both fail together on 4,096 pairs. Errors are 128 units on the left and one unit on the right.</text>
+</svg>

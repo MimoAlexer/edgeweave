@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1056" viewBox="0 0 1440 1056" role="img" aria-labelledby="title desc">
+<title id="title">Moving a probe saves six additions</title>
+<desc id="desc">In an eight-bit adder, one probe observes carry and the other moves along the sum bits. The minimum suite falls from 15 to 9 tests when moving from bit 7 to bit 4. Each pair can detect 109 faults, including 97 shared faults and 12 unique to each.</desc>
+<rect x="0" y="0" width="1440" height="1056" fill="#FCFBF7" rx="0"/>
+<text x="65" y="55" font-size="19" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="700" fill="#006A69">EDGEWEAVE    /    DIGITAL LOGIC EXPERIMENT</text>
+<text x="65" y="125" font-size="55" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="700" fill="#112D38">Moving one probe saves six tests</text>
+<text x="65" y="175" font-size="25" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="400" fill="#465F6C">Keep one probe on the carry. Move the other across the eight sum bits of a ripple adder.</text>
+<text x="65" y="241" font-size="26" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="700" fill="#112D38">Minimum additions needed to expose every detectable fault</text>
+<path d="M118 644 L1368 644" stroke="#C4D5D7" stroke-width="2" fill="none"/>
+<text x="98" y="651" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="400" fill="#465F6C">8</text>
+<path d="M118 562 L1368 562" stroke="#C4D5D7" stroke-width="2" fill="none"/>
+<text x="98" y="569" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="400" fill="#465F6C">10</text>
+<path d="M118 480 L1368 480" stroke="#C4D5D7" stroke-width="2" fill="none"/>
+<text x="98" y="487" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="400" fill="#465F6C">12</text>
+<path d="M118 398 L1368 398" stroke="#C4D5D7" stroke-width="2" fill="none"/>
+<text x="98" y="405" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="400" fill="#465F6C">14</text>
+<path d="M118 316 L1368 316" stroke="#C4D5D7" stroke-width="2" fill="none"/>
+<text x="98" y="323" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="400" fill="#465F6C">16</text>
+<path d="M805 603 L805 654" stroke="#006A69" stroke-width="3" fill="none"/>
+<path d="M1285 357 L1285 654" stroke="#B04223" stroke-width="3" fill="none"/>
+<polyline points="165,316 325,357 485,439 645,521 805,603 965,521 1125,439 1285,357" stroke="#6D8C96" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<circle cx="165" cy="316" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="165" y="290" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">16</text>
+<text x="165" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 0</text>
+<circle cx="325" cy="357" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="325" y="331" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">15</text>
+<text x="325" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 1</text>
+<circle cx="485" cy="439" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="485" y="413" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">13</text>
+<text x="485" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 2</text>
+<circle cx="645" cy="521" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="645" y="495" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">11</text>
+<text x="645" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 3</text>
+<circle cx="805" cy="603" r="15" stroke="#FCFBF7" stroke-width="4" fill="#006A69"/>
+<text x="805" y="577" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#006A69">9</text>
+<text x="805" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#006A69">Bit 4</text>
+<circle cx="965" cy="521" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="965" y="495" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">11</text>
+<text x="965" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 5</text>
+<circle cx="1125" cy="439" r="10" stroke="#FCFBF7" stroke-width="4" fill="#112D38"/>
+<text x="1125" y="413" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">13</text>
+<text x="1125" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="400" fill="#112D38">Bit 6</text>
+<circle cx="1285" cy="357" r="15" stroke="#FCFBF7" stroke-width="4" fill="#B04223"/>
+<text x="1285" y="331" font-size="31" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#B04223">15</text>
+<text x="1285" y="688" font-size="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#B04223">Bit 7</text>
+<rect x="118" y="711" width="617" height="50" fill="#E6EEEF" rx="5"/>
+<text x="426" y="744" font-size="21" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">107 faults detectable at each position</text>
+<rect x="751" y="711" width="617" height="50" fill="#D7EDE7" rx="5"/>
+<text x="1059" y="744" font-size="21" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">109 faults detectable at each position</text>
+<text x="65" y="827" font-size="27" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="700" fill="#112D38">The two arrangements share 97 of their 109 detectable faults</text>
+<text x="65" y="875" font-size="22" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="700" fill="#006A69">12 only with bit 4</text>
+<text x="720" y="875" font-size="22" font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="700" fill="#112D38">97 shared faults</text>
+<text x="1375" y="875" font-size="22" font-family="DejaVu Sans,sans-serif" text-anchor="end" font-weight="700" fill="#B04223">12 only with bit 7</text>
+<rect x="65" y="891" width="128.92561983471074" height="23" fill="#006A69" rx="3"/>
+<rect x="198.92561983471074" y="891" width="1042.1487603305786" height="23" fill="#112D38" rx="3"/>
+<rect x="1246.0743801652893" y="891" width="128.92561983471074" height="23" fill="#B04223" rx="3"/>
+<text x="65" y="965" font-size="22" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="400" fill="#112D38">Both arrangements expose 109 of 188 single stuck-at faults. Moving from bit 7 to bit 4 cuts the suite by 40%.</text>
+<text x="65" y="1009" font-size="20" font-family="DejaVu Sans,sans-serif" text-anchor="start" font-weight="400" fill="#465F6C">Each test adds two eight-bit numbers. All 65,536 binary input pairs and 511 nonempty output selections were checked.</text>
+</svg>

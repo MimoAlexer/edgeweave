@@ -1,0 +1,12 @@
+# The top input bit is unknown. The bottom column generates a carry.
+input left x1
+input right 11
+gate carry AND left[0] right[0]
+gate generated AND left[1] right[1]
+gate propagate_xor XOR left[1] right[1]
+gate propagate_or OR left[1] right[1]
+gate with_xor AND propagate_xor carry
+gate with_or AND propagate_or carry
+gate out_xor OR generated with_xor
+gate out_or OR generated with_or
+probe left right out_xor out_or

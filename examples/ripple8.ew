@@ -1,0 +1,35 @@
+# An eight-bit ripple adder with a ninth output bit for the final carry.
+# The same four-bit slice is reused twice. Each contains four bit cells.
+input left 00000000
+input right 00000000
+use dut add8 left right -> result
+probe left right result
+
+module add8 a b -> out
+const zero 0
+use low add4 a[3:0] b[3:0] zero -> lo mid
+use high add4 a[7:4] b[7:4] mid -> hi carry
+gate top CAT carry hi
+gate out CAT top lo
+end
+
+module add4 a b cin -> result cout
+use bit0 full a[0] b[0] cin -> s0 c1
+use bit1 full a[1] b[1] c1 -> s1 c2
+use bit2 full a[2] b[2] c2 -> s2 c3
+use bit3 full a[3] b[3] c3 -> s3 cout
+gate lo CAT s1 s0
+gate hi CAT s3 s2
+gate result CAT hi lo
+end
+
+# Use OR for carry propagation so two known ones force a carry even
+# if the third input is x.
+module full x y cin -> sum cout
+gate partial XOR x y
+gate sum XOR partial cin
+gate generated AND x y
+gate either OR x y
+gate passed AND either cin
+gate cout OR generated passed
+end

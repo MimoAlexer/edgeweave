@@ -1,0 +1,18 @@
+# 00 wait, 01 add one, 10 add two, 11 cancel. Price is five.
+clock tick 5
+input coin 00
+const pad 0
+const zero 000
+gate amount CAT pad coin
+gate total ADD credit amount
+gate nonzero_low OR total[0] total[1]
+gate at_least_five AND total[2] nonzero_low
+gate cancel AND coin[1] coin[0]
+gate accepted NOT cancel
+gate sale AND accepted at_least_five
+gate clear OR cancel sale
+gate next_credit MUX clear total zero
+dff credit next_credit tick init 000
+dff vend sale tick init 0
+probe tick coin credit vend
+until 65

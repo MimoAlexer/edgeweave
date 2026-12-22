@@ -1,0 +1,10 @@
+# Choose a file defining full at the command line.
+module add4 a b cin -> result cout
+use bit0 full a[0] b[0] cin -> s0 c1
+use bit1 full a[1] b[1] c1 -> s1 c2
+use bit2 full a[2] b[2] c2 -> s2 c3
+use bit3 full a[3] b[3] c3 -> s3 cout
+gate lo CAT s1 s0
+gate hi CAT s3 s2
+gate result CAT hi lo
+end

@@ -1,0 +1,12 @@
+# Keep the lowest asserted bit before rotating. An empty ring is
+# interpreted as phase 0, so the next state in that case is phase 1.
+clock tick 5
+dff q next tick init 0000000000000001
+const zero 0000000000000000
+const seed 0000000000000001
+gate negative SUB zero q
+gate lowest AND q negative
+gate empty EQ q zero
+gate chosen MUX empty lowest seed
+gate next CAT chosen[14:0] chosen[15]
+probe q

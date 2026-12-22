@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1240" viewBox="0 0 1500 1240" role="img" aria-labelledby="title description">
+<title id="title">65,536 starts reach zero. Then only one.</title>
+<desc id="description">A pair of signed byte registers rotates by a quarter turn and shrinks each clock. When gain increases from 64 to 65 over 128, a path to the origin becomes a square loop through the coordinates plus or minus one.</desc>
+<rect width="1500" height="1240" fill="#FCFBF7"/>
+<text x="66.0" y="57.0" font-size="22" fill="#006D68" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="62.0" y="137.0" font-size="59" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">65,536 starts reach zero. Then only one.</text>
+<text x="66.0" y="196.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Each tick rotates the point 90°, scales it and rounds to the nearest integer, breaking ties to even.</text>
+<text x="66.0" y="238.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Both traces start at (−128, 64). The plots begin after five ticks, at the hollow dots.</text>
+<text x="404.0" y="314.0" font-size="37" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Gain 64/128</text>
+<path d="M136.0,898.0 L136.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="136.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−4</text>
+<path d="M203.0,898.0 L203.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="203.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−3</text>
+<path d="M270.0,898.0 L270.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="270.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−2</text>
+<path d="M337.0,898.0 L337.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="337.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−1</text>
+<path d="M404.0,898.0 L404.0,362.0" fill="none" stroke="#829DA4" stroke-width="2.5"/>
+<text x="404.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M471.0,898.0 L471.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="471.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M538.0,898.0 L538.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="538.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M605.0,898.0 L605.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="605.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">3</text>
+<path d="M672.0,898.0 L672.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="672.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">4</text>
+<path d="M136.0,898.0 L672.0,898.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="906.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−5</text>
+<path d="M136.0,831.0 L672.0,831.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="839.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−4</text>
+<path d="M136.0,764.0 L672.0,764.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="772.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−3</text>
+<path d="M136.0,697.0 L672.0,697.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="705.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−2</text>
+<path d="M136.0,630.0 L672.0,630.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="638.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−1</text>
+<path d="M136.0,563.0 L672.0,563.0" fill="none" stroke="#829DA4" stroke-width="2.5"/>
+<text x="112.0" y="571.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M136.0,496.0 L672.0,496.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="504.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M136.0,429.0 L672.0,429.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="437.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M136.0,362.0 L672.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="112.0" y="370.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">3</text>
+<text x="703.0" y="571.0" font-size="24" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">x</text>
+<text x="103.0" y="341.0" font-size="24" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">y</text>
+<path d="M270.0,831.0 L513.2,648.6" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M526.0,639.0 L505.6,641.8 L517.6,657.8 Z" fill="#102D3B"/>
+<path d="M538.0,630.0 L425.9,517.9" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M414.6,506.6 L420.3,526.4 L434.4,512.3 Z" fill="#102D3B"/>
+<path d="M404.0,496.0 L404.0,532.0" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M404.0,548.0 L414.0,530.0 L394.0,530.0 Z" fill="#102D3B"/>
+<circle cx="270.0" cy="831.0" r="11" stroke="#102D3B" stroke-width="4" fill="#FCFBF7"/>
+<circle cx="538.0" cy="630.0" r="8" stroke="#102D3B" stroke-width="4" fill="#102D3B"/>
+<circle cx="404.0" cy="496.0" r="8" stroke="#102D3B" stroke-width="4" fill="#102D3B"/>
+<circle cx="404.0" cy="563.0" r="14" stroke="#006D68" stroke-width="4" fill="#006D68"/>
+<text x="404.0" y="1001.0" font-size="28" fill="#006D68" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">The point stops at zero on tick 8</text>
+<text x="1104.0" y="314.0" font-size="37" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Gain 65/128</text>
+<path d="M836.0,898.0 L836.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="836.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−4</text>
+<path d="M903.0,898.0 L903.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="903.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−3</text>
+<path d="M970.0,898.0 L970.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="970.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−2</text>
+<path d="M1037.0,898.0 L1037.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="1037.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">−1</text>
+<path d="M1104.0,898.0 L1104.0,362.0" fill="none" stroke="#829DA4" stroke-width="2.5"/>
+<text x="1104.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M1171.0,898.0 L1171.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="1171.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M1238.0,898.0 L1238.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="1238.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M1305.0,898.0 L1305.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="1305.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">3</text>
+<path d="M1372.0,898.0 L1372.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="1372.0" y="940.0" font-size="22" fill="#47616D" text-anchor="middle" font-weight="400" font-family="DejaVu Sans,sans-serif">4</text>
+<path d="M836.0,898.0 L1372.0,898.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="906.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−5</text>
+<path d="M836.0,831.0 L1372.0,831.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="839.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−4</text>
+<path d="M836.0,764.0 L1372.0,764.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="772.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−3</text>
+<path d="M836.0,697.0 L1372.0,697.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="705.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−2</text>
+<path d="M836.0,630.0 L1372.0,630.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="638.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">−1</text>
+<path d="M836.0,563.0 L1372.0,563.0" fill="none" stroke="#829DA4" stroke-width="2.5"/>
+<text x="812.0" y="571.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">0</text>
+<path d="M836.0,496.0 L1372.0,496.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="504.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">1</text>
+<path d="M836.0,429.0 L1372.0,429.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="437.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">2</text>
+<path d="M836.0,362.0 L1372.0,362.0" fill="none" stroke="#CDDBDB" stroke-width="1.5"/>
+<text x="812.0" y="370.0" font-size="22" fill="#47616D" text-anchor="end" font-weight="400" font-family="DejaVu Sans,sans-serif">3</text>
+<text x="1403.0" y="571.0" font-size="24" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">x</text>
+<text x="803.0" y="341.0" font-size="24" fill="#47616D" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">y</text>
+<path d="M970.0,898.0 L1280.8,649.4" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M1293.3,639.4 L1273.0,642.8 L1285.5,658.4 Z" fill="#102D3B"/>
+<path d="M1305.0,630.0 L1188.2,454.8" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M1179.3,441.5 L1181.0,462.0 L1197.6,450.9 Z" fill="#102D3B"/>
+<path d="M1171.0,429.0 L1064.7,482.1" fill="none" stroke="#102D3B" stroke-width="5"/>
+<path d="M1050.4,489.3 L1071.0,490.2 L1062.0,472.3 Z" fill="#102D3B"/>
+<circle cx="970.0" cy="898.0" r="11" stroke="#102D3B" stroke-width="4" fill="#FCFBF7"/>
+<circle cx="1305.0" cy="630.0" r="8" stroke="#102D3B" stroke-width="4" fill="#102D3B"/>
+<circle cx="1171.0" cy="429.0" r="8" stroke="#102D3B" stroke-width="4" fill="#102D3B"/>
+<path d="M1037.0,496.0 L1037.0,599.0" fill="none" stroke="#B34221" stroke-width="8"/>
+<path d="M1037.0,615.0 L1047.0,597.0 L1027.0,597.0 Z" fill="#B34221"/>
+<circle cx="1037.0" cy="496.0" r="10" stroke="#B34221" stroke-width="4" fill="#B34221"/>
+<path d="M1037.0,630.0 L1140.0,630.0" fill="none" stroke="#B34221" stroke-width="8"/>
+<path d="M1156.0,630.0 L1138.0,620.0 L1138.0,640.0 Z" fill="#B34221"/>
+<circle cx="1037.0" cy="630.0" r="10" stroke="#B34221" stroke-width="4" fill="#B34221"/>
+<path d="M1171.0,630.0 L1171.0,527.0" fill="none" stroke="#B34221" stroke-width="8"/>
+<path d="M1171.0,511.0 L1161.0,529.0 L1181.0,529.0 Z" fill="#B34221"/>
+<circle cx="1171.0" cy="630.0" r="10" stroke="#B34221" stroke-width="4" fill="#B34221"/>
+<path d="M1171.0,496.0 L1068.0,496.0" fill="none" stroke="#B34221" stroke-width="8"/>
+<path d="M1052.0,496.0 L1070.0,506.0 L1070.0,486.0 Z" fill="#B34221"/>
+<circle cx="1171.0" cy="496.0" r="10" stroke="#B34221" stroke-width="4" fill="#B34221"/>
+<text x="1104.0" y="1001.0" font-size="28" fill="#B34221" text-anchor="middle" font-weight="700" font-family="DejaVu Sans,sans-serif">Four corners repeat every four ticks</text>
+<path d="M66.0,1040.0 L1434.0,1040.0" fill="none" stroke="#CDDBDB" stroke-width="2"/>
+<text x="66.0" y="1098.0" font-size="31" fill="#102D3B" text-anchor="start" font-weight="700" font-family="DejaVu Sans,sans-serif">At 65/128, 65,025 starts reach the square. Another 510 circle the axes.</text>
+<text x="66.0" y="1146.0" font-size="26" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Only the origin stays at zero. The change comes from rounding 64/128 to 0 and 65/128 to 1.</text>
+<text x="66.0" y="1200.0" font-size="21" fill="#47616D" text-anchor="start" font-weight="400" font-family="DejaVu Sans,sans-serif">Two signed 8-bit registers  /  Every starting pair checked at each of 128 gains  /  examples/spiral.ew</text>
+</svg>

@@ -1,0 +1,13 @@
+# Rotate a valid one-hot word. Any invalid word restarts at phase 0.
+clock tick 5
+dff q next tick init 0000000000000001
+const zero 0000000000000000
+const seed 0000000000000001
+gate rotation CAT q[14:0] q[15]
+gate before SUB q seed
+gate other AND q before
+gate at_most_one EQ other zero
+gate empty EQ q zero
+gate ok XOR at_most_one empty
+gate next MUX ok seed rotation
+probe q

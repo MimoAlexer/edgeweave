@@ -1,0 +1,20 @@
+# A single input pulse sampled at 3 ns reaches q at 5 ns and echo at 8 ns.
+# The largest window endpoint sets the horizon in this example.
+clock clk 3
+input launch 0
+dff q launch clk init 0 after 2
+gate echo BUF q after 3
+gate pair CAT q echo
+at 1 launch 1
+at 7 launch 0
+probe launch pair
+
+always 0 2 pair 0x
+known 3 16 pair
+always 0 4 q 0
+eventually 3 5 q 1
+always 5 10 q 1
+eventually 8 10 pair 11
+always 8 13 pair ?1
+always 11 13 pair 01
+always 14 16 pair 00

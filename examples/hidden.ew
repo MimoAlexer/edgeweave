@@ -1,0 +1,16 @@
+# Data and the clock change together. A settled trace never shows skew high.
+clock tick 2
+input d 0
+dff launch d tick init 0
+gate skew XOR d launch
+dff seen skew tick init 0
+at 2 d 1
+at 6 d 0
+at 14 d 1
+always 0 16 skew 0
+expect 2 seen 1
+expect 6 seen 1
+expect 10 seen 0
+expect 14 seen 1
+probe d launch skew seen
+until 16

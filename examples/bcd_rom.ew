@@ -1,0 +1,7 @@
+# The same decimal sequence via a ROM. Input declaration order is reversed.
+clock tick 2
+input clear 0
+input step 0
+rom next digit 0001 0010 0011 0100 0101 0110 0111 1000 1001 0000 0000 0000 0000 0000 0000 0000
+dff digit next tick init 0000 enable step reset clear 0000
+probe digit

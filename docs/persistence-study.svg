@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1120" viewBox="0 0 1480 1120" role="img" aria-labelledby="title desc">
+<title id="title">Each sample has a 50% chance of being high</title>
+<desc id="desc">On a faulty five-bit counter, 32 consecutive highs cause a wrap. When the input repeats with probability 50% the failure rate is one in 4.29 billion. A repeat probability of 93.75% gives a 6.76% failure rate.</desc>
+<rect width="1480" height="1120" fill="#FCFBF7"/>
+<text x="66" y="52" font-size="20" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#006D68">EDGEWEAVE / DIGITAL LOGIC EXPERIMENT</text>
+<text x="64" y="120" font-size="52" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">Each sample has a 50% chance of being high</text>
+<text x="66" y="173" font-size="26" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">A five-bit counter fails on 32 consecutive highs. How often the input repeats changes the odds.</text>
+<path d="M66 214 L1414 214" stroke="#BDCDCE" stroke-width="2"/>
+<text x="66" y="267" font-size="24" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">Chance of repeating the last level</text>
+<text x="66" y="336" font-size="24" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">Chance of failure in 32 samples</text>
+<text x="791" y="269" font-size="32" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#006D68">50%</text>
+<text x="791" y="340" font-size="36" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#006D68">1 in 4.29 billion</text>
+<text x="1213" y="269" font-size="32" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#B34221">93.75%</text>
+<text x="1213" y="340" font-size="36" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#B34221">6.76%</text>
+<path d="M66 382 L1414 382" stroke="#BDCDCE" stroke-width="2"/>
+<text x="66" y="438" font-size="23" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">Failure probability</text>
+<text x="1414" y="438" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">Log scale  /  Each row is a factor of 100</text>
+<text x="245" y="488" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1</text>
+<path d="M286 480 L1342 480" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="245" y="560" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1 in 100</text>
+<path d="M286 552 L1342 552" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="245" y="632" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1 in 10,000</text>
+<path d="M286 624 L1342 624" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="245" y="704" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1 in 1 million</text>
+<path d="M286 696 L1342 696" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="245" y="776" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1 in 100 million</text>
+<path d="M286 768 L1342 768" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="245" y="848" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="end" fill="#47616D">1 in 10 billion</text>
+<path d="M286 840 L1342 840" stroke="#BDCDCE" stroke-width="1.6"/>
+<text x="286" y="887" font-size="21" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#006D68">50%</text>
+<path d="M286 836.79 L286 850" stroke="#006D68" stroke-width="1.8"/>
+<circle cx="286" cy="826.79" r="14" fill="#006D68" stroke="#FCFBF7" stroke-width="3"/>
+<text x="418" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">56.25%</text>
+<path d="M418 779.7 L418 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="418" cy="769.7" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="550" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">62.5%</text>
+<path d="M550 728.63 L550 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="550" cy="718.63" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="682" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">68.75%</text>
+<path d="M682 682.44 L682 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="682" cy="672.44" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="814" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">75%</text>
+<path d="M814 640.27 L814 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="814" cy="630.27" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="946" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">81.25%</text>
+<path d="M946 601.47 L946 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="946" cy="591.47" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="1078" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">87.5%</text>
+<path d="M1078 565.56 L1078 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="1078" cy="555.56" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="1210" y="887" font-size="21" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#B34221">93.75%</text>
+<path d="M1210 532.12 L1210 850" stroke="#B34221" stroke-width="1.8"/>
+<circle cx="1210" cy="522.12" r="14" fill="#B34221" stroke="#FCFBF7" stroke-width="3"/>
+<text x="1342" y="887" font-size="21" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">100%</text>
+<path d="M1342 500.84 L1342 850" stroke="#BDCDCE" stroke-width="1.8"/>
+<circle cx="1342" cy="490.84" r="9" fill="#102D3B" stroke="#FCFBF7" stroke-width="3"/>
+<text x="815" y="938" font-size="24" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="#102D3B">Chance of repeating the last level</text>
+<path d="M66 974 L1414 974" stroke="#BDCDCE" stroke-width="2"/>
+<text x="66" y="1032" font-size="30" font-weight="700" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#102D3B">The failure is 290,428,635 times as likely in the 93.75% repeat model.</text>
+<text x="66" y="1080" font-size="23" font-weight="400" font-family="DejaVu Sans,sans-serif" text-anchor="start" fill="#47616D">Exact counts over 16 equally likely symbols per sample. Both models start with a fair first bit.</text>
+</svg>
